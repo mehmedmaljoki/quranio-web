@@ -1,7 +1,7 @@
 ---
 import { marked } from 'marked';
-import { APP, CONTACT_EMAIL, GOATCOUNTER_CODE, PUBLISHER, SIGNUP_ACTION, SIGNUP_SERVICE } from '../config';
-import { copyFor, type Language, type PageKind } from '../i18n';
+import { CONTACT_EMAIL, GOATCOUNTER_CODE, PUBLISHER, SIGNUP_ACTION, SIGNUP_SERVICE } from '../config';
+import { copyFor, hrefFor, type Language, type PageKind } from '../i18n';
 interface Props { lang: Language; page: PageKind }
 const { lang, page } = Astro.props;
 const t = copyFor(lang.code);
@@ -17,13 +17,15 @@ const values: Record<string, string> = {
   name: PUBLISHER.name ?? open(de ? 'Vor- und Nachname' : 'full name'),
   address: PUBLISHER.address ?? open(de ? 'Straße, PLZ, Ort, Land' : 'street, postcode, town, country'),
   email: CONTACT_EMAIL ? `[${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL})` : open(de ? 'E-Mail-Adresse' : 'email address'),
-  appPrivacy: APP.privacyUrl,
+  appPrivacy: hrefFor(lang, 'app'),
+  sitePrivacy: hrefFor(lang, 'privacy'),
+  imprint: hrefFor(lang, 'imprint'),
 };
 let text = read(page);
-for (const key of ['analytics', 'signup', 'signupService', 'name', 'address', 'email', 'appPrivacy']) text = text.replaceAll(`{{${key}}}`, () => values[key]!);
+for (const key of ['analytics', 'signup', 'signupService', 'name', 'address', 'email', 'appPrivacy', 'sitePrivacy', 'imprint']) text = text.replaceAll(`{{${key}}}`, () => values[key]!);
 const html = await marked.parse(text, { breaks: true });
 ---
-<article class="wrap block"><h1>{t.footer[page as 'imprint' | 'privacy']}</h1><Fragment set:html={html} /></article>
+<article class="wrap block"><h1>{t.footer[page as 'imprint' | 'privacy' | 'app']}</h1><Fragment set:html={html} /></article>
 <style>
   article { max-width: 50rem; }
   h1 { font-size: clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem); margin-block-end: 2rem; }

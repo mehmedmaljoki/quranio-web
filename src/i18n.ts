@@ -12,16 +12,18 @@ export interface Language {
   /** Address parts of the legal pages. */
   imprint: string;
   privacy: string;
+  /** The app's privacy policy. The stores and the app link to it: never change a published one. */
+  app: string;
 }
 
 /** English lives at the root, every other language under its code. To add one: its
  * src/copy/<code>.json, its legal texts in src/legal/, then published: true. */
 export const LANGUAGES: Language[] = [
-  { code: 'en', label: 'English', dir: 'ltr', published: true, imprint: 'imprint', privacy: 'privacy' },
-  { code: 'de', label: 'Deutsch', dir: 'ltr', published: true, imprint: 'impressum', privacy: 'datenschutz' },
-  { code: 'bs', label: 'Bosanski', dir: 'ltr', published: false, imprint: 'impressum', privacy: 'privatnost' },
-  { code: 'ms', label: 'Bahasa Melayu', dir: 'ltr', published: false, imprint: 'imprint', privacy: 'privasi' },
-  { code: 'ar', label: 'العربية', dir: 'rtl', published: false, imprint: 'imprint', privacy: 'privacy' },
+  { code: 'en', label: 'English', dir: 'ltr', published: true, imprint: 'imprint', privacy: 'privacy', app: 'app-privacy' },
+  { code: 'de', label: 'Deutsch', dir: 'ltr', published: true, imprint: 'impressum', privacy: 'datenschutz', app: 'app-datenschutz' },
+  { code: 'bs', label: 'Bosanski', dir: 'ltr', published: false, imprint: 'impressum', privacy: 'privatnost', app: 'app-privatnost' },
+  { code: 'ms', label: 'Bahasa Melayu', dir: 'ltr', published: false, imprint: 'imprint', privacy: 'privasi', app: 'app-privasi' },
+  { code: 'ar', label: 'العربية', dir: 'rtl', published: false, imprint: 'imprint', privacy: 'privacy', app: 'app-privacy' },
 ];
 
 /** `PREVIEW_ALL=1 npm run build` also builds the unpublished languages, to look at them. */
@@ -49,7 +51,7 @@ const isObject = (v: unknown): v is Record<string, unknown> =>
 
 const base = new URL(SITE_URL).pathname.replace(/\/$/, '');
 
-export type PageKind = 'home' | 'imprint' | 'privacy';
+export type PageKind = 'home' | 'imprint' | 'privacy' | 'app';
 
 /** Path below the site's address, without slashes around it. */
 export function slugFor(lang: Language, page: PageKind): string {

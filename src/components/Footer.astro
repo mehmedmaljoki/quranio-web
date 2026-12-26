@@ -12,6 +12,7 @@ const { t, lang, page } = Astro.props;
     <li><a href={CONTACT_EMAIL ? `mailto:${CONTACT_EMAIL}` : hrefFor(lang, 'imprint')}>{t.footer.contact}</a></li>
     <li><a href={hrefFor(lang, 'imprint')}>{t.footer.imprint}</a></li>
     <li><a href={hrefFor(lang, 'privacy')}>{t.footer.privacy}</a></li>
+    <li><a href={hrefFor(lang, 'app')}>{t.footer.app}</a></li>
   </ul></nav>
   <div id="languages"><ul>{SHOWN.map((l) => <li><a href={hrefFor(l, page)} hreflang={l.code} lang={l.code} data-keep-source aria-current={l.code === lang.code ? 'page' : undefined}>{l.label}</a></li>)}</ul></div>
 </div></footer>

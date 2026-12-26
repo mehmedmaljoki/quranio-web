@@ -28,6 +28,16 @@ npm run build     # writes dist/
 3. The screenshots and the store titles in the footer (`footer.official`) are those of app version 6.0.0, so publish once it is in both stores, and compare the titles.
 4. Settings > Pages: source "GitHub Actions", then the custom domain and "Enforce HTTPS". Then Actions > Publish > Run workflow.
 
+## Files the app reads
+
+The app gets these from this site, so their addresses must never change once an app version uses them:
+
+| File | What for |
+| --- | --- |
+| `/app-privacy/`, `/de/app-datenschutz/` | privacy policy of the app, linked from the app and both stores (`src/legal/app.<language>.md`) |
+| `/app-version.json` | notice about a new version. After every release set `latest` once both stores show it. `minimum` forces an update, so only for a broken version |
+| `/search-index/*.db` | prepared search per translation. A new index version adds files; the old ones stay |
+
 ## Statistics (off)
 
 `GOATCOUNTER_CODE` in `src/config.ts` switches on [GoatCounter](https://www.goatcounter.com) (no cookies) and its paragraph on the privacy page. Clicks are counted as `<store>-<place>-<source>`, for example `google-play-hero-instagram`. The source comes from the link: `?utm_source=instagram`, `tiktok` or `youtube`.

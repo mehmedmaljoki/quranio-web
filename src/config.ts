@@ -14,8 +14,6 @@ export const APP = {
     de: 'https://apps.apple.com/at/app/quranio-koran-hifz-mushaf/id6779358433',
   } as Record<string, string>,
   googlePlayUrl: 'https://play.google.com/store/apps/details?id=ai.ijaza.app',
-  /** The app's own privacy policy. It stays where the app expects it. */
-  privacyUrl: 'https://mehmedmaljoki.github.io/hifz-legal/privacy.html',
 } as const;
 
 export const SOCIAL = [
