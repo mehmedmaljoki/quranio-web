@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "title": "Quranio – Memorize the Quran (Hifz) with Tajweed",
+    "description": "Memorize the Quran and keep it: smart review, Tajweed on every word and a full Mushaf. Free, no ads, no account."
+  },
+  "header": { "download": "Get the app", "language": "Language" },
+  "hero": {
+    "title": "Keep your hifz for life.",
+    "lead": "Memorize the Quran with smart review, Tajweed on every word and a calm, ad-free experience.",
+    "note": "Free · No ads · No account"
+  },
+  "problem": {
+    "title": "Memorizing is hard. Keeping it is harder.",
+    "body": "A surah you knew well last month has gaps today. It happens to almost everyone, because with every new juz there is more to review. Quranio keeps track of what is due, and when.",
+    "verseTranslation": "And We have certainly made the Qur’ān easy for remembrance, so is there any who will remember?",
+    "verseSource": "Al-Qamar 54:17 · Translation: Saheeh International"
+  },
+  "steps": {
+    "title": "Three steps, every day",
+    "items": [
+      { "title": "Choose what to memorize.", "body": "Start from any juz and mark the surahs you already know." },
+      { "title": "Review what is due.", "body": "Each day the app shows which passages need you most, and how long they will take." },
+      { "title": "Watch your heart fill.", "body": "Every juz you memorize fills its part of the heart with gold." }
+    ]
+  },
+  "pillars": {
+    "title": "Like a good teacher at your side",
+    "items": [
+      { "title": "It stays in your heart", "body": "New passages return daily, older ones at growing intervals, before they fade." },
+      { "title": "With its source", "body": "Tap a word to see its Tajweed rules, often with the matching verse from al-Jazariyya." },
+      { "title": "Sincere", "body": "Free and without ads, made as sadaqa jariya." }
+    ],
+    "note": "Quranio helps you study. It does not replace a teacher."
+  },
+  "heart": {
+    "title": "Every juz you keep becomes part of your heart.",
+    "body": "Thirty juz, thirty parts. Your heart fills at your own pace."
+  },
+  "features": {
+    "title": "Everything for your hifz in one place",
+    "items": [
+      { "title": "Smart review", "body": "A plan for each day that fits the time you have." },
+      { "title": "Memorize", "body": "Listen, read along, then recite from memory, ayah by ayah." },
+      { "title": "Tajweed", "body": "Colours in the text and an explanation for every rule." },
+      { "title": "Mushaf", "body": "Madinah prints, a Tajweed Mushaf, IndoPak or flowing text." },
+      { "title": "Progress", "body": "See what is firm, what needs care and which days you studied." },
+      { "title": "Reminders", "body": "At a time you choose, or after a prayer." },
+      { "title": "Light and dark", "body": "Calm colours for the day and for the night." },
+      { "title": "Listen along (Alpha)", "body": "Recite, and the hidden page reveals itself word by word. Recognition runs on your device." }
+    ]
+  },
+  "sincerity": {
+    "title": "Free. No ads. No selling your data.",
+    "body": "Quranio is meant as sadaqa jariya, a good deed that continues for as long as someone learns with it. Nobody who wants to become a Hafiz should have to pay for it.",
+    "support": "If you wish, you can support Quranio with a one-time purchase in the app. As thanks you receive more widgets, app icons and colours. Everything for your hifz stays free for everyone."
+  },
+  "roadmap": {
+    "title": "From your first letter to Hafiz",
+    "body": "Today Quranio is at your side for hifz. The path that leads there is planned next.",
+    "items": [
+      { "title": "Alif-Ba course", "status": "Planned" },
+      { "title": "Learning to read", "status": "Planned" },
+      { "title": "Hifz", "status": "In the app now" }
+    ],
+    "signup": { "label": "Email address", "button": "Notify me", "note": "One email when a new part is ready. Nothing else." }
+  },
+  "faq": {
+    "title": "Questions and answers",
+    "items": [
+      { "q": "Is Quranio really free?", "a": "Yes. Reading, listening, memorizing, reviewing and all statistics are free, with no ads and no subscription. A one-time purchase to support the app is optional." },
+      { "q": "Does it work offline?", "a": "Yes. The Quran text, your plan, review and Tajweed rules are on your device. Recitations, printed Mushaf pages, tafsir and some translations need the internet the first time and can then stay on your device." },
+      { "q": "Is my data private?", "a": "Your progress, notes and recordings are kept on your device. There is no account and no tracking. An automatic backup can be kept in your own iCloud or Google backup. If you support the app, the service RevenueCat verifies the purchase with an anonymous ID." },
+      { "q": "Which riwaya and which Mushaf?", "a": "Hafs an Asim, as the 15-line Madinah Mushaf, a Tajweed Mushaf, the IndoPak Mushaf or flowing text." },
+      { "q": "Which languages are available?", "a": "The app is available in English, German, Bosnian, Serbian, Croatian, Turkish, Albanian, French, Indonesian and Malay. Translations of the Quran are available in 21 languages." },
+      { "q": "Can beginners use it?", "a": "Yes. You can begin with a short surah, listen to it and follow the transliteration. A course for the Arabic letters does not exist yet. It is planned." }
+    ]
+  },
+  "final": { "title": "Keep your hifz for life.", "body": "Begin today with one ayah." },
+  "footer": {
+    "official": "Quranio is an app by Mehmed Maljoki. Official accounts: @quranioapp",
+    "imprint": "Legal notice", "privacy": "Privacy", "contact": "Contact"
+  }
+}
