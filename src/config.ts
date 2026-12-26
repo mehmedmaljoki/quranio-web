@@ -25,10 +25,12 @@ export const SOCIAL = [
 /** Shown in the footer and the legal pages. null: the pages show a marked placeholder. */
 export const CONTACT_EMAIL: string | null = 'quranio.app@gmail.com';
 
-/** Legal notice (Austria: ECG § 5, MedienG §§ 24, 25). null: a marked placeholder. */
-export const PUBLISHER: { name: string | null; address: string | null } = {
+/** Legal notice (Austria: MedienG § 25 (5), small website: name and town are enough).
+ * Never a private street address: this repository and the site are public.
+ * null: a marked placeholder. */
+export const PUBLISHER: { name: string | null; town: string | null } = {
   name: 'Mehmed Maljoki',
-  address: null,
+  town: null,
 };
 
 /** GoatCounter's site code (https://<code>.goatcounter.com). null: no statistics, no script,

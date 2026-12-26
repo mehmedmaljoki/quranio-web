@@ -1,17 +1,15 @@
-## Angaben nach § 5 ECG und § 25 MedienG
+## Offenlegung nach § 25 MedienG
 
-**Medieninhaber, Herausgeber und Diensteanbieter**
+**Medieninhaber**
 
 {{name}}
-{{address}}
+{{town}}
 
 E-Mail: {{email}}
 
 ## Worum es geht
 
 Quranio ist eine App zum Auswendiglernen, Lesen und Hören des Korans. Diese Seite stellt die App vor und verweist auf die App-Stores von Apple und Google.
-
-**Grundlegende Richtung (§ 25 Abs. 4 MedienG):** Informationen über die App Quranio.
 
 ## Hinweise zu Inhalten
 

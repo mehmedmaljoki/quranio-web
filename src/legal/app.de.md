@@ -8,7 +8,7 @@ Quranio funktioniert ohne Konto. Dein Lernfortschritt, deine Notizen, Aufnahmen 
 
 ## Verantwortlich
 
-{{name}}, E-Mail: {{email}}. Die Anschrift steht im [Impressum]({{imprint}}).
+{{name}}, E-Mail: {{email}}. Mehr dazu im [Impressum]({{imprint}}).
 
 ## Was auf deinem Gerät gespeichert wird
 

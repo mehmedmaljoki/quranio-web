@@ -1,17 +1,15 @@
-## Information under Austrian law (§ 5 ECG, § 25 MedienG)
+## Disclosure under Austrian law (§ 25 MedienG)
 
-**Publisher and service provider**
+**Publisher**
 
 {{name}}
-{{address}}
+{{town}}
 
 Email: {{email}}
 
 ## About this site
 
 Quranio is an app for memorizing, reading and listening to the Quran. This site presents the app and links to the app stores of Apple and Google.
-
-**Editorial line (§ 25 (4) MedienG):** information about the Quranio app.
 
 ## Notes on the content
 

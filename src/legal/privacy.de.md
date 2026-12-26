@@ -7,7 +7,6 @@ Diese Seite setzt keine Cookies, speichert nichts in deinem Browser und zeigt ke
 ## Verantwortlich
 
 {{name}}
-{{address}}
 E-Mail: {{email}}
 
 ## Aufruf der Seite

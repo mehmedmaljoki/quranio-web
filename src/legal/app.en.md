@@ -8,7 +8,7 @@ Quranio works without an account. Your progress, notes, recordings and settings 
 
 ## Who is responsible
 
-{{name}}, email: {{email}}. The postal address is in the [legal notice]({{imprint}}).
+{{name}}, email: {{email}}. More in the [legal notice]({{imprint}}).
 
 ## What is stored on your device
 

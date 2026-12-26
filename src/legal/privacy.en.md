@@ -7,7 +7,6 @@ This site sets no cookies, stores nothing in your browser and shows no ads. Font
 ## Who is responsible
 
 {{name}}
-{{address}}
 Email: {{email}}
 
 ## Visiting the site
