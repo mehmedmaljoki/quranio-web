@@ -29,7 +29,7 @@ export const CONTACT_EMAIL: string | null = 'quranio.app@gmail.com';
 
 /** Legal notice (Austria: ECG § 5, MedienG §§ 24, 25). null: a marked placeholder. */
 export const PUBLISHER: { name: string | null; address: string | null } = {
-  name: null,
+  name: 'Mehmed Maljoki',
   address: null,
 };
 

@@ -23,7 +23,7 @@ npm run build     # writes dist/
 
 ## Before the site goes online
 
-1. `src/config.ts`: `PUBLISHER` (name and postal address). Until then the legal pages show marked placeholders and the publish workflow stops.
+1. `src/config.ts`: `PUBLISHER.address`, the postal address. Until then the legal pages show marked placeholders and the publish workflow stops.
 2. `SITE_URL`: the real address. `https://<user>.github.io/<repository>` works too; paths, canonical links and the sitemap follow it.
 3. The screenshots and the store titles in the footer (`footer.official`) are those of app version 6.0.0, so publish once it is in both stores, and compare the titles.
 4. Settings > Pages: source "GitHub Actions", then the custom domain and "Enforce HTTPS". Then Actions > Publish > Run workflow.
