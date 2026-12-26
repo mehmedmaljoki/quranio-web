@@ -1,3 +1,54 @@
 # quranio-web
 
-Landing page for the Quranio app. Texts live in one file per language: `src/copy/<language>.json`.
+Landing page of the Quran app Quranio. Static, built with [Astro](https://astro.build), no cookies, no requests to other hosts.
+
+```bash
+npm install
+npm run dev       # http://localhost:4321
+npm run check     # same texts in every language, the verse letter for letter
+npm run build     # writes dist/
+```
+
+## Where things are
+
+| What | Where |
+| --- | --- |
+| Texts | `src/copy/<language>.json`, one file per language |
+| Legal notice, privacy | `src/legal/<page>.<language>.md` |
+| Address of the site, contact, store links, statistics, sign-up | `src/config.ts` |
+| Colours, type, radii | top of `src/styles/global.css` |
+| Sections, in order | `src/components/Home.astro` |
+| Screenshots | `src/assets/shots/<language>/`, converted to AVIF and WebP by the build |
+| Icons and share pictures | `scripts/make-images.mjs` draws them from `public/icon.svg` and the claim; needs `playwright-core` and Chrome |
+
+## Before the site goes online
+
+1. `src/config.ts`: `PUBLISHER` and `CONTACT_EMAIL`. Until then the legal pages show marked placeholders and the publish workflow stops.
+2. `SITE_URL`: the real address. `https://<user>.github.io/<repository>` works too; paths, canonical links and the sitemap follow it.
+3. The screenshots and the store titles in the footer (`footer.official`) are those of app version 6.0.0, so publish once it is in both stores, and compare the titles.
+4. Settings > Pages: source "GitHub Actions", then the custom domain and "Enforce HTTPS". Then Actions > Publish > Run workflow.
+
+## Statistics (off)
+
+`GOATCOUNTER_CODE` in `src/config.ts` switches on [GoatCounter](https://www.goatcounter.com) (no cookies) and its paragraph on the privacy page. Clicks are counted as `<store>-<place>-<source>`, for example `google-play-hero-instagram`. The source comes from the link: `?utm_source=instagram`, `tiktok` or `youtube`.
+
+## Email sign-up (off)
+
+`SIGNUP_ACTION` (the form address of the service) and `SIGNUP_SERVICE` (its name) switch on the form and its privacy paragraph. The service must confirm addresses by email (double opt-in) and put an unsubscribe link in every message.
+
+## Add a language
+
+1. `src/copy/<code>.json`, translated from `en.json`. While you work, missing texts appear in English; `npm run check` lists them.
+2. `src/legal/imprint.<code>.md` and `privacy.<code>.md`; without them the English text shows.
+3. `src/assets/shots/<code>/`; without them the English pictures show.
+4. `published: true` in `src/i18n.ts`, and the language in `astro.config.mjs` for the sitemap.
+
+`PREVIEW_ALL=1 npm run build` also builds unpublished languages. Arabic runs from right to left; it still needs a heading font with Arabic letters.
+
+## Links that open the app
+
+`public/.well-known/` is prepared for `/open/*`. Replace `APPLE_TEAM_ID` and `PLAY_APP_SIGNING_SHA256_FINGERPRINT` (Play Console > App integrity > App signing key). They work only once an app version declares this domain. After publishing, check the content type of `apple-app-site-association`: Apple asks for `application/json`.
+
+## Credits
+
+Fraunces, Inter and Amiri Quran: SIL Open Font License 1.1. Verse 54:17: Saheeh International (English), Frank Bubenheim and Nadeem Elyas (German). The store badges are Apple's and Google's official files, unchanged apart from the trimmed empty margin of Google's. App icon, screenshots and texts: all rights reserved.

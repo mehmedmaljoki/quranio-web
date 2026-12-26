@@ -1,0 +1,3 @@
+## Statistics
+
+We count visits with GoatCounter, without cookies and without recognising you again. It counts the page opened, the page or campaign you came from, rough details of browser, screen size and country, and whether a store button was used. The data is kept on servers in Finland and Germany. The legal basis is our legitimate interest in knowing whether the site is used (Art. 6(1)(f) GDPR). If you came from one of our posts, the Google Play button passes on the source, for example "instagram", to Google Play. More in [GoatCounter's privacy policy](https://www.goatcounter.com/help/privacy).

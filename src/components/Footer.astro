@@ -1,0 +1,26 @@
+---
+import { CONTACT_EMAIL, SOCIAL } from '../config';
+import { SHOWN, hrefFor, type Copy, type Language, type PageKind } from '../i18n';
+import Wordmark from './Wordmark.astro';
+interface Props { t: Copy; lang: Language; page: PageKind }
+const { t, lang, page } = Astro.props;
+---
+<footer class="night"><div class="wrap">
+  <div class="about"><Wordmark /><p class="muted">{t.footer.official}</p></div>
+  <nav aria-label={t.a11y.official}><ul>{SOCIAL.map((s) => <li><a href={s.url} rel="me">{s.name}</a></li>)}</ul></nav>
+  <nav aria-label={t.a11y.legal}><ul>
+    <li><a href={CONTACT_EMAIL ? `mailto:${CONTACT_EMAIL}` : hrefFor(lang, 'imprint')}>{t.footer.contact}</a></li>
+    <li><a href={hrefFor(lang, 'imprint')}>{t.footer.imprint}</a></li>
+    <li><a href={hrefFor(lang, 'privacy')}>{t.footer.privacy}</a></li>
+  </ul></nav>
+  <div id="languages"><ul>{SHOWN.map((l) => <li><a href={hrefFor(l, page)} hreflang={l.code} lang={l.code} data-keep-source aria-current={l.code === lang.code ? 'page' : undefined}>{l.label}</a></li>)}</ul></div>
+</div></footer>
+<style>
+  footer { border-block-start: 1px solid var(--navy-surface); padding-block: 3rem 3.5rem; }
+  .wrap { display: grid; gap: 0.5rem 2rem; }
+  .about { display: grid; gap: 0.9rem; max-width: 24rem; margin-block-end: 1rem; align-content: start; font-size: 0.9375rem; }
+  li a { display: inline-block; padding-block: 0.6rem; text-decoration: none; }
+  li a:hover, li a[aria-current] { text-decoration: underline; text-decoration-color: var(--gold); }
+  @media (max-width: 51.99rem) { ul { display: flex; flex-wrap: wrap; column-gap: 1.75rem; } }
+  @media (min-width: 52rem) { .wrap { grid-template-columns: 2fr 1fr 1fr 1fr; } }
+</style>

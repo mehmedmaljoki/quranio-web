@@ -1,0 +1,10 @@
+---
+import Star from './Star.astro';
+---
+<span class="wordmark"><span class="sr">Quranio</span><span aria-hidden="true">Quran<span class="i">ı<Star /></span>o</span></span>
+<style>
+  .wordmark { font: 600 1.5rem/1 var(--display); letter-spacing: -0.01em; white-space: nowrap; }
+  .i { position: relative; display: inline-block; }
+  .i :global(.star) { position: absolute; width: 0.3em; height: 0.3em; inset-block-start: 0.05em; inset-inline-start: 50%; translate: -50% 0; color: var(--gold); }
+  :global([dir='rtl']) .i :global(.star) { translate: 50% 0; }
+</style>

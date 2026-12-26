@@ -1,0 +1,3 @@
+## Statistik
+
+Wir zählen Besuche mit GoatCounter, ohne Cookies und ohne dich wiederzuerkennen. Gezählt werden die aufgerufene Seite, die Seite oder Kampagne, von der du kommst, ungefähre Angaben zu Browser, Bildschirmgröße und Land und ob ein Store-Knopf angetippt wurde. Die Daten liegen auf Servern in Finnland und Deutschland. Rechtsgrundlage ist unser berechtigtes Interesse zu wissen, ob die Seite genutzt wird (Art. 6 Abs. 1 lit. f DSGVO). Kommst du über einen unserer Beiträge, geben wir beim Tippen auf den Google-Play-Knopf die Quelle, zum Beispiel „instagram“, an Google Play weiter. Mehr dazu in der [Datenschutzerklärung von GoatCounter](https://www.goatcounter.com/help/privacy).

@@ -1,0 +1,45 @@
+---
+import type { Copy } from '../i18n';
+import BookEdge from './BookEdge.astro';
+interface Props { t: Copy }
+const { t } = Astro.props;
+// The heart every user of the app sees: a square of four by four tiles standing on its point with a
+// lobe of seven on each upper side. Juz 30 is the point at the foot, Juz 1 stands at the top.
+const cells: [number, number][] = [];
+for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) cells.push([i + 0.5, j + 0.5]);
+for (let k = 0; k < 4; k++) cells.push([4.5, k + 0.5], [k + 0.5, 4.5]);
+for (let k = 1; k < 4; k++) cells.push([5.5, k], [k, 5.5]);
+const tiles = cells
+  .map(([u, v]) => ({ x: (u - v) * Math.SQRT1_2, y: -(u + v) * Math.SQRT1_2 }))
+  .sort((a, b) => (Math.abs(b.y - a.y) > 0.01 ? b.y - a.y : b.x - a.x))
+  .map((p, i) => ({ x: p.x.toFixed(3), y: p.y.toFixed(3), juz: 30 - i }));
+---
+<BookEdge from="paper" to="navy" />
+<section class="night stage" data-heart>
+  <div class="still"><div class="wrap">
+    <svg viewBox="-3.85 -6.75 7.7 6.8" role="img" aria-label={t.a11y.heart}>
+      {tiles.map((q) => (
+        <g data-juz={q.juz} transform={`translate(${q.x} ${q.y})`}>
+          <rect x="-.46" y="-.46" width=".92" height=".92" rx=".13" transform="rotate(45)" />
+          <text y=".125" text-anchor="middle">{q.juz}</text>
+        </g>
+      ))}
+    </svg>
+    <h2>{t.heart.title}</h2>
+    <p class="lead muted">{t.heart.body}</p>
+  </div></div>
+</section>
+<BookEdge from="navy" to="paper" />
+<style>
+  .still { display: grid; align-items: center; padding-block: clamp(3rem, 8vw, 6rem); }
+  .wrap { display: grid; justify-items: center; text-align: center; gap: 1.25rem; }
+  svg[role] { width: min(100%, 27rem, 52svh); height: auto; margin-block-end: 1rem; overflow: visible; }
+  h2 { max-width: 17em; }
+  rect { fill: var(--gold); transition: fill 0.35s; }
+  text { font: 600 0.34px var(--text); fill: var(--navy); transition: fill 0.35s; }
+  .moving g:not(.on) rect { fill: var(--navy-surface); }
+  .moving g:not(.on) text { fill: #8c99b1; }
+  /* Only while the heart moves the section is taller than the screen and its content stands still. */
+  .moving { height: 210svh; }
+  .moving .still { position: sticky; inset-block-start: 4.25rem; min-height: calc(100svh - 4.25rem); padding-block: 1.5rem; }
+</style>

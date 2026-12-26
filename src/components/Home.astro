@@ -1,0 +1,26 @@
+---
+import type { Copy, Language } from '../i18n';
+import Faq from './Faq.astro';
+import Features from './Features.astro';
+import FinalCta from './FinalCta.astro';
+import Hero from './Hero.astro';
+import JuzHeart from './JuzHeart.astro';
+import Pillars from './Pillars.astro';
+import Problem from './Problem.astro';
+import Roadmap from './Roadmap.astro';
+import Sincerity from './Sincerity.astro';
+import Steps from './Steps.astro';
+interface Props { t: Copy; lang: Language }
+const { t, lang } = Astro.props;
+// Store reviews have their place between Roadmap and Faq once there are enough of them.
+---
+<Hero t={t} lang={lang.code} />
+<Problem t={t} />
+<Steps t={t} lang={lang.code} />
+<Pillars t={t} />
+<JuzHeart t={t} />
+<Features t={t} lang={lang.code} />
+<Sincerity t={t} />
+<Roadmap t={t} />
+<Faq t={t} />
+<FinalCta t={t} lang={lang.code} />

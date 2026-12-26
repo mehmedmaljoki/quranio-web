@@ -1,0 +1,20 @@
+---
+import type { Copy } from '../i18n';
+import Icon from './Icon.astro';
+interface Props { t: Copy }
+const { t } = Astro.props;
+const icons = ['heart', 'source', 'sincere'];
+---
+<section class="block pillars"><div class="wrap">
+  <h2>{t.pillars.title}</h2>
+  <ul>{t.pillars.items.map((p, i) => <li><Icon name={icons[i]!} /><h3>{p.title}</h3><p>{p.body}</p></li>)}</ul>
+  <p class="muted">{t.pillars.note}</p>
+</div></section>
+<style>
+  .pillars { padding-block-start: 0; }
+  ul { display: grid; gap: 1.25rem; margin-block: clamp(2rem, 4vw, 3.5rem) 1.5rem; }
+  li { background: #fff; border-radius: var(--r-m); padding: min(1.75rem, 28px); box-shadow: var(--shadow); display: grid; gap: 0.6rem; align-content: start; }
+  li :global(.icon) { width: 2.5rem; height: 2.5rem; margin-block-end: 0.5rem; }
+  h3 { font: 600 1.5rem/1.25 var(--display); }
+  @media (min-width: 52rem) { ul { grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 1.75rem); } li { padding: 2.25rem; } }
+</style>

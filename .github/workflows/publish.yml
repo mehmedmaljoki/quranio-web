@@ -1,0 +1,32 @@
+# Publishes the site on GitHub Pages. Runs only when someone starts it by hand
+# (Actions > Publish > Run workflow); Settings > Pages > Source must be "GitHub Actions".
+name: Publish
+on: workflow_dispatch
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+      - name: No placeholder may go online
+        run: |
+          if grep -rl '<mark>' dist; then echo 'Fill in src/config.ts first'; exit 1; fi
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+          include-hidden-files: true # .well-known would be left out otherwise
+      - id: deploy
+        uses: actions/deploy-pages@v5

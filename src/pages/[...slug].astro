@@ -1,0 +1,19 @@
+---
+import Home from '../components/Home.astro';
+import Legal from '../components/Legal.astro';
+import Base from '../layouts/Base.astro';
+import { SHOWN, copyFor, slugFor, type Language, type PageKind } from '../i18n';
+
+export function getStaticPaths() {
+  const pages: PageKind[] = ['home', 'imprint', 'privacy'];
+  return SHOWN.flatMap((lang) => pages.map((page) => ({ params: { slug: slugFor(lang, page) || undefined }, props: { lang, page } })));
+}
+interface Props { lang: Language; page: PageKind }
+const { lang, page } = Astro.props;
+const t = copyFor(lang.code);
+---
+{page === 'home' ? (
+  <Base t={t} lang={lang} page={page} index={lang.published}><Home t={t} lang={lang} /></Base>
+) : (
+  <Base t={t} lang={lang} page={page} index={lang.published} title={`${t.footer[page]} – Quranio`} description={`${t.footer[page]}: Quranio`}><Legal lang={lang} page={page} /></Base>
+)}

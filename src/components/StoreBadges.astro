@@ -1,0 +1,26 @@
+---
+import { APP } from '../config';
+import { asset, type Copy } from '../i18n';
+interface Props { t: Copy; lang: string; place: string }
+const { t, lang, place } = Astro.props;
+const art = lang === 'de' ? 'de' : 'en';
+---
+<ul class="badges" data-badges>
+  <li data-store="ios"><a href={APP.appStoreUrlFor[lang] ?? APP.appStoreUrl} data-store-link="app-store" data-place={place}>
+    <img src={asset(`badges/app-store-${art}.svg`)} alt={t.badges.appStore} width="168" height="56" /></a></li>
+  <li data-store="android"><a href={`${APP.googlePlayUrl}&hl=${lang}`} data-store-link="google-play" data-place={place}>
+    <img src={asset(`badges/google-play-${art}.webp`)} alt={t.badges.googlePlay} width="188" height="56" /></a></li>
+</ul>
+<script is:inline>
+  // The visitor's own store first, in the reading and keyboard order too.
+  if (/Android/i.test(navigator.userAgent)) {
+    const list = document.currentScript.previousElementSibling;
+    list.prepend(list.querySelector('[data-store=android]'));
+  }
+</script>
+<style>
+  .badges { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+  .badges a { display: block; border-radius: 10px; }
+  .badges img { height: 3.5rem; width: auto; }
+  @media (max-width: 30rem) { .badges { gap: 0.75rem; } .badges img { height: 2.9rem; } }
+</style>

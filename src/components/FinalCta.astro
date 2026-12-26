@@ -1,0 +1,20 @@
+---
+import { asset, type Copy } from '../i18n';
+import BookEdge from './BookEdge.astro';
+import StoreBadges from './StoreBadges.astro';
+interface Props { t: Copy; lang: string }
+const { t, lang } = Astro.props;
+---
+<BookEdge from="paper" to="navy" />
+<section class="night" id="download"><div class="wrap">
+  <img src={asset('icon.svg')} alt="" width="176" height="176" loading="lazy" />
+  <h2>{t.final.title}</h2>
+  <p class="lead muted">{t.final.body}</p>
+  <StoreBadges t={t} lang={lang} place="final" />
+</div></section>
+<style>
+  section { padding-block: clamp(2.5rem, 6vw, 5rem) clamp(5rem, 10vw, 8rem); }
+  .wrap { display: grid; justify-items: center; text-align: center; gap: 1.25rem; }
+  .wrap > img { width: clamp(9rem, 16vw, 13rem); }
+  .wrap :global(.badges) { justify-content: center; margin-block-start: 0.75rem; }
+</style>

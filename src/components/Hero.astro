@@ -1,0 +1,39 @@
+---
+import type { Copy } from '../i18n';
+import BookEdge from './BookEdge.astro';
+import Phone from './Phone.astro';
+import StoreBadges from './StoreBadges.astro';
+interface Props { t: Copy; lang: string }
+const { t, lang } = Astro.props;
+---
+<section class="hero">
+  <div class="night ground"><div class="wrap grid">
+    <div class="words">
+      <h1>{t.hero.title}</h1>
+      <p class="lead muted">{t.hero.lead}</p>
+      <StoreBadges t={t} lang={lang} place="hero" />
+      <p class="note">{t.hero.note}</p>
+    </div>
+  </div></div>
+  <BookEdge from="navy" to="paper" draw />
+  <div class="wrap grid over"><div class="device"><Phone shot="today" lang={lang} alt={t.shots.today} sizes="(max-width: 52rem) 17rem, 21rem" first /></div></div>
+</section>
+<style>
+  .hero { position: relative; --device: min(17rem, 82vw); }
+  .ground { padding-block: clamp(2.25rem, 6vw, 5rem) 0; }
+  .words { display: grid; gap: 1.5rem; }
+  .note { font-size: 0.9375rem; color: var(--muted-dark); }
+  .device { width: var(--device); margin-inline: auto; }
+  /* The phone stands in front of the gold line: half on midnight, half on paper. */
+  .ground { padding-block-end: calc(var(--device) * 1.55); }
+  .over { position: relative; z-index: 1; margin-block-start: calc(var(--device) * -1.62); }
+  @media (min-width: 52rem) {
+    .hero { --device: clamp(16rem, 25vw, 21rem); }
+    .grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(2rem, 5vw, 5rem); }
+    .ground { padding-block: clamp(3.5rem, 7vw, 6.5rem) clamp(3rem, 5vw, 5rem); }
+    .words { gap: 1.75rem; max-width: 37rem; }
+    .over { position: absolute; inset-block-start: clamp(2.5rem, 5vw, 4.5rem); inset-inline: 0; margin-block: 0; pointer-events: none; }
+    .device { grid-column: 2; }
+    .hero { padding-block-end: clamp(5rem, 10vw, 9rem); }
+  }
+</style>

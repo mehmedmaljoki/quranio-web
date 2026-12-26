@@ -1,0 +1,22 @@
+---
+// The gold line under the open Mushaf of the app icon, stretched over the page. It closes a dark
+// section ("down") or opens one ("up").
+interface Props { from: string; to: string; draw?: boolean }
+const { from, to, draw = false } = Astro.props;
+const curve = 'M0 18C82 0 188 10 264 92C340 10 446 0 528 18';
+---
+<svg class:list={['edge', { draw }]} viewBox="0 0 528 96" preserveAspectRatio="none" aria-hidden="true" style={`background:var(--${to})`}>
+  <path d={`${curve}V-2H0Z`} fill={`var(--${from})`} />
+  <path class="line" d="M264 92C188 10 82 0 0 18" />
+  <path class="line" d="M264 92C340 10 446 0 528 18" />
+</svg>
+<style>
+  .edge { width: 100%; height: clamp(2rem, 6.5vw, 5.75rem); margin-block: -1px; position: relative; }
+  .line { fill: none; stroke: var(--gold); stroke-width: 3; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+  @media (prefers-reduced-motion: no-preference) {
+    .draw .line { clip-path: inset(0 0 0 0); animation: open 1.5s 0.25s cubic-bezier(0.3, 0, 0.2, 1) both; }
+    .draw .line:last-child { animation-name: open-end; }
+  }
+  @keyframes open { from { clip-path: inset(-10% 0 -10% 100%); } to { clip-path: inset(-10% 0 -10% -2%); } }
+  @keyframes open-end { from { clip-path: inset(-10% 100% -10% 0); } to { clip-path: inset(-10% -2% -10% 0); } }
+</style>

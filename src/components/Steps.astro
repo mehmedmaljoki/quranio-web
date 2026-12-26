@@ -1,0 +1,33 @@
+---
+import type { Copy } from '../i18n';
+import Phone from './Phone.astro';
+interface Props { t: Copy; lang: string }
+const { t, lang } = Astro.props;
+const shots = ['knowledge', 'day', 'progress'] as const;
+---
+<section class="block steps"><div class="wrap">
+  <h2>{t.steps.title}</h2>
+  <ol>
+    {t.steps.items.map((s, i) => (
+      <li>
+        <div class="words"><span class="n" aria-hidden="true">{i + 1}</span><h3>{s.title}</h3><p>{s.body}</p></div>
+        <div class="view"><Phone shot={shots[i]!} lang={lang} alt={t.shots[shots[i]!]} sizes="(max-width: 52rem) 17rem, 18rem" /></div>
+      </li>
+    ))}
+  </ol>
+</div></section>
+<style>
+  .steps { padding-block-start: 0; }
+  ol { display: grid; gap: 1.25rem; margin-block-start: clamp(2rem, 4vw, 3.5rem); }
+  li { display: grid; grid-template-rows: auto 1fr; background: var(--sand); border-radius: var(--r-l); overflow: hidden; }
+  .words { padding: min(1.75rem, 28px) min(1.75rem, 28px) 0; display: grid; grid-template-columns: auto 1fr; gap: 0.4rem min(0.9rem, 15px); align-content: start; }
+  .n { font: 600 2rem/1 var(--display); color: var(--gold-text); }
+  h3 { align-self: center; }
+  .words p { grid-column: 1 / -1; }
+  /* The phone stands in its card and shows its upper part. */
+  .view { width: min(17rem, 78%); margin: 1.75rem auto 0; aspect-ratio: 17 / 23; min-height: 0; align-self: end; }
+  @media (min-width: 52rem) {
+    ol { grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 1.75rem); }
+    .view { aspect-ratio: 17 / 26; }
+  }
+</style>

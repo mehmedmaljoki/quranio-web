@@ -1,0 +1,22 @@
+---
+import type { Copy } from '../i18n';
+interface Props { t: Copy }
+const { t } = Astro.props;
+---
+<section class="block faq"><div class="wrap">
+  <h2>{t.faq.title}</h2>
+  <div>{t.faq.items.map((f) => <details><summary><h3>{f.q}</h3><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" /></svg></summary><p>{f.a}</p></details>)}</div>
+</div></section>
+<style>
+  .faq { padding-block-start: 0; }
+  .wrap { display: grid; gap: 2rem; }
+  details { border-block-end: 1px solid #d9ccb3; }
+  details:first-child { border-block-start: 1px solid #d9ccb3; }
+  summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding-block: 1.25rem; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary svg { width: 1.25rem; height: 1.25rem; flex: none; stroke: var(--gold-text); stroke-width: 2; stroke-linecap: round; transition: rotate 0.2s; }
+  details[open] svg { rotate: 45deg; }
+  details p { padding-block-end: 1.5rem; max-width: 42rem; }
+  @media (prefers-reduced-motion: reduce) { summary svg { transition: none; } }
+  @media (min-width: 62rem) { .wrap { grid-template-columns: 1fr 1.6fr; gap: clamp(3rem, 6vw, 6rem); } }
+</style>

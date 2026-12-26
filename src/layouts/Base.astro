@@ -1,0 +1,76 @@
+---
+import frauncesUrl from '@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url';
+import interUrl from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { APP, GOATCOUNTER_CODE, SOCIAL } from '../config';
+import { LANGUAGES, SHOWN, absolute, asset, copyFor, hrefFor, type Copy, type Language, type PageKind } from '../i18n';
+import '../styles/global.css';
+
+interface Props { t: Copy; lang: Language; page: PageKind; title?: string; description?: string; index?: boolean }
+const { t, lang, page, title = t.meta.title, description = t.meta.description, index = true } = Astro.props;
+const url = absolute(hrefFor(lang, page));
+const image = absolute(asset(`og/${lang.published ? lang.code : 'en'}.png`));
+const published = LANGUAGES.filter((l) => l.published);
+const other = SHOWN.find((l) => l.code !== lang.code && l.published);
+const data = {
+  '@context': 'https://schema.org',
+  '@type': 'MobileApplication',
+  name: APP.name,
+  description,
+  url,
+  image: absolute(asset('icon-512.png')),
+  operatingSystem: 'iOS, Android',
+  applicationCategory: 'EducationalApplication',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  author: { '@type': 'Person', name: APP.developer },
+  installUrl: [APP.appStoreUrl, APP.googlePlayUrl],
+  sameAs: [APP.appStoreUrl, APP.googlePlayUrl, ...SOCIAL.map((s) => s.url)],
+};
+---
+<!doctype html>
+<html lang={lang.code} dir={lang.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {index ? <link rel="canonical" href={url} /> : <meta name="robots" content="noindex" />}
+    {index && published.map((l) => <link rel="alternate" hreflang={l.code} href={absolute(hrefFor(l, page))} />)}
+    {index && <link rel="alternate" hreflang="x-default" href={absolute(hrefFor(LANGUAGES[0]!, page))} />}
+    <meta name="theme-color" content="#0F1D33" />
+    <meta name="apple-itunes-app" content={`app-id=${APP.appStoreId}`} />
+    <link rel="icon" href={asset('icon.svg')} type="image/svg+xml" />
+    <link rel="icon" href={asset('icon-48.png')} sizes="48x48" type="image/png" />
+    <link rel="apple-touch-icon" href={asset('apple-touch-icon.png')} />
+    <link rel="preload" href={frauncesUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={APP.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:locale" content={lang.code} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${APP.name}: ${t.hero.title}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    {page === 'home' && index && <script is:inline type="application/ld+json" set:html={JSON.stringify(data)} />}
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.a11y.skip}</a>
+    <Header t={t} lang={lang} page={page} other={other} otherHint={other ? copyFor(other.code).langHint : ''} />
+    <main id="main"><slot /></main>
+    <Footer t={t} lang={lang} page={page} />
+    <script>
+      import '../scripts/page';
+    </script>
+    {GOATCOUNTER_CODE && (
+      <script is:inline data-goatcounter={`https://${GOATCOUNTER_CODE}.goatcounter.com/count`} async src="https://gc.zgo.at/count.js" />
+    )}
+  </body>
+</html>

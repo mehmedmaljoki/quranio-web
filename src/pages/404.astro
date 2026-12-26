@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { LANGUAGES, copyFor, hrefFor } from '../i18n';
+// GitHub Pages shows one 404 page for every address, so it speaks every published language.
+const lang = LANGUAGES[0]!;
+const published = LANGUAGES.filter((l) => l.published);
+---
+<Base t={copyFor('en')} lang={lang} page="home" title="404 – Quranio" index={false}>
+  <div class="wrap block">
+    {published.map((l, i) => {
+      const t = copyFor(l.code).notFound;
+      const H = i === 0 ? 'h1' : 'h2';
+      return <section lang={l.code}><H class="title">{t.title}</H><p>{t.body} <a href={hrefFor(l)}>{t.link}</a></p></section>;
+    })}
+  </div>
+</Base>
+<style>
+  .wrap { display: grid; gap: 3.5rem; }
+  .title { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.75rem); margin-block-end: 0.75rem; }
+</style>

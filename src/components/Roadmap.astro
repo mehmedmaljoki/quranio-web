@@ -1,0 +1,49 @@
+---
+import { SIGNUP_ACTION } from '../config';
+import { asset, type Copy } from '../i18n';
+import Star from './Star.astro';
+interface Props { t: Copy }
+const { t } = Astro.props;
+const last = t.roadmap.items.length - 1;
+---
+<section class="block"><div class="wrap">
+  <div class="head"><h2>{t.roadmap.title}</h2><p class="lead">{t.roadmap.body}</p></div>
+  <ol>
+    {t.roadmap.items.map((r, i) => (
+      <li class:list={{ now: i === last }}>
+        <span class="mark">{i === last ? <img src={asset('icon.svg')} alt="" width="56" height="56" loading="lazy" /> : <Star />}</span>
+        <h3>{r.title}</h3><p class="muted">{r.status}</p>
+      </li>
+    ))}
+  </ol>
+  {SIGNUP_ACTION && (
+    <form action={SIGNUP_ACTION} method="post">
+      <label for="email">{t.roadmap.signup.label}</label>
+      <div><input id="email" name="email" type="email" required autocomplete="email" aria-describedby="email-note" /><button>{t.roadmap.signup.button}</button></div>
+      <p id="email-note" class="muted">{t.roadmap.signup.note}</p>
+    </form>
+  )}
+</div></section>
+<style>
+  .head { display: grid; gap: 1.25rem; max-width: 40rem; }
+  ol { margin-block-start: clamp(2.5rem, 5vw, 4rem); display: grid; }
+  li { position: relative; display: grid; grid-template-columns: 3.5rem 1fr; column-gap: 1.25rem; align-items: center; padding-block-end: 2.25rem; }
+  li:last-child { padding-block-end: 0; }
+  .mark { grid-row: 1 / 3; width: 3.5rem; height: 3.5rem; display: grid; place-items: center; position: relative; z-index: 1; background: var(--paper); }
+  .mark :global(.star) { width: 1.9rem; color: #cdbfa6; }
+  .mark img { border-radius: 14px; }
+  li h3 { align-self: end; }
+  li p { align-self: start; }
+  li:not(:last-child)::before { content: ''; position: absolute; inset-block: 1.75rem -1.75rem; inset-inline-start: calc(1.75rem - 1.5px); border-inline-start: 3px dotted #cdbfa6; }
+  @media (min-width: 52rem) {
+    ol { grid-template-columns: repeat(3, 1fr); }
+    li { grid-template-columns: 1fr; row-gap: 0.15rem; padding-block-end: 0; }
+    .mark { grid-row: auto; margin-block-end: 0.9rem; }
+    li:not(:last-child)::before { inset-block: 1.75rem auto; inset-inline: 4rem 0.6rem; border-inline-start: 0; border-block-start: 3px dotted #cdbfa6; }
+  }
+  form { margin-block-start: 3rem; display: grid; gap: 0.6rem; max-width: 30rem; }
+  label { font-weight: 600; }
+  form div { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+  input { flex: 1 1 14rem; min-height: 3rem; padding-inline: 1rem; font: inherit; color: inherit; background: #fff; border: 1.5px solid var(--muted); border-radius: var(--r-s); }
+  button { min-height: 3rem; padding-inline: 1.5rem; font: 650 1rem var(--text); background: var(--navy); color: var(--ivory); border: 0; border-radius: 99px; cursor: pointer; }
+</style>

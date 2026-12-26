@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["APPLE_TEAM_ID.ai.ijaza.app"],
+        "components": [{ "/": "/open/*", "comment": "Only links made for the app; the landing page stays in the browser." }]
+      }
+    ]
+  }
+}

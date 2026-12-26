@@ -1,0 +1,16 @@
+---
+import { Picture } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+interface Props { shot: string; lang: string; alt: string; sizes: string; first?: boolean }
+const { shot, lang, alt, sizes, first = false } = Astro.props;
+const all = import.meta.glob<{ default: ImageMetadata }>('../assets/shots/*/*.png', { eager: true });
+const src = (all[`../assets/shots/${lang}/${shot}.png`] ?? all[`../assets/shots/en/${shot}.png`])!.default;
+---
+<div class="phone">
+  <Picture src={src} alt={alt} formats={['avif', 'webp']} fallbackFormat="jpg" widths={[260, 390, 540, 720]} sizes={sizes} quality={70}
+    loading={first ? 'eager' : 'lazy'} fetchpriority={first ? 'high' : 'auto'} decoding={first ? 'sync' : 'async'} />
+</div>
+<style>
+  .phone { padding: 2.4%; background: #05090f; border-radius: 13.5% / 6.4%; box-shadow: 0 0 0 1.5px #3a4a66, var(--shadow); }
+  .phone :global(img) { width: 100%; border-radius: 11.5% / 5.3%; }
+</style>

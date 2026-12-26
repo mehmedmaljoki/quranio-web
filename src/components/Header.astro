@@ -1,0 +1,60 @@
+---
+import { SHOWN, asset, hrefFor, type Copy, type Language, type PageKind } from '../i18n';
+import Wordmark from './Wordmark.astro';
+interface Props { t: Copy; lang: Language; page: PageKind; other: Language | undefined; otherHint: string }
+const { t, lang, page, other, otherHint } = Astro.props;
+// Two languages fit beside the button on a phone; with more, one link leads to the list in the footer.
+const many = SHOWN.length > 2;
+---
+<header class="night">
+  <div class="wrap row">
+    <a class="home" href={hrefFor(lang)} aria-label={t.a11y.home}>
+      <img src={asset('icon.svg')} alt="" width="40" height="40" /><Wordmark />
+    </a>
+    {many && <a class="more" href="#languages" aria-label={t.a11y.languages}>{lang.code.toUpperCase()}</a>}
+    <nav aria-label={t.a11y.languages} class:list={{ many }}>
+      <ul>
+        {SHOWN.map((l) => (
+          <li><a href={hrefFor(l, page)} hreflang={l.code} lang={l.code} data-keep-source aria-current={l.code === lang.code ? 'page' : undefined}>
+            <span class="long">{l.label}</span><span class="short" aria-hidden="true">{l.code.toUpperCase()}</span>
+          </a></li>
+        ))}
+      </ul>
+    </nav>
+    <a class="get" href={page === 'home' ? '#download' : `${hrefFor(lang)}#download`}>{t.header.download}</a>
+  </div>
+  {other && (
+    <p class="hint" hidden data-language-hint={other.code} lang={other.code}><a href={hrefFor(other, page)} hreflang={other.code} data-keep-source>{otherHint}</a></p>
+  )}
+</header>
+<style>
+  header { position: sticky; inset-block-start: 0; z-index: 10; }
+  .row { container-type: inline-size; display: flex; align-items: center; gap: 0.75rem 1.25rem; min-height: 4.25rem; }
+  .home { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; margin-inline-end: auto; min-height: 2.75rem; }
+  .home img { border-radius: 10px; width: min(2.5rem, 44px); height: min(2.5rem, 44px); }
+  ul { display: flex; gap: 0.25rem; }
+  nav a { display: grid; place-items: center; min-height: 2.75rem; min-width: 44px; padding-inline: 0.6rem; text-decoration: none; color: var(--muted-dark); font-size: 0.9375rem; font-weight: 500; }
+  nav a[aria-current] { color: var(--ivory); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 0.45em; }
+  nav a:hover { color: var(--ivory); }
+  .short, .more { display: none; }
+  .more { min-width: 44px; min-height: 2.75rem; place-items: center; font-size: 0.9375rem; font-weight: 500; }
+  .get { display: grid; place-items: center; min-height: 2.75rem; padding: 0.4rem 1.2rem; border-radius: 99px; background: var(--gold); color: var(--navy); font-size: 0.9375rem; font-weight: 650; text-decoration: none; text-align: center; line-height: 1.2; white-space: nowrap; }
+  .get:hover { background: #ecc67a; }
+  .hint { position: fixed; inset-block-end: max(1rem, env(safe-area-inset-bottom)); inset-inline: 1rem; width: fit-content; margin-inline: auto; background: var(--navy-surface); border-radius: var(--r-s); box-shadow: var(--shadow); }
+  .hint a { display: block; padding: 0.7rem 1.1rem; font-size: 0.9375rem; }
+  @media (max-width: 40rem) {
+    .long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .short { display: block; }
+    .row { gap: 0.5rem; }
+    ul { gap: 0; }
+    nav.many { display: none; }
+    .more { display: grid; }
+    /* One tap to the other language; which one is open is plain to see. */
+    nav a[aria-current] { display: none; }
+    .get { padding-inline: min(1rem, 20px); }
+  }
+  /* Narrow window or very large text: first the word mark steps aside (its link keeps its name),
+     then the language link, which the footer has too. */
+  @container (max-width: 18em) { .home :global(.wordmark) { display: none; } }
+  @container (max-width: 9.5em) { nav { display: none; } }
+</style>
