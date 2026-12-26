@@ -25,7 +25,7 @@ export const SOCIAL = [
 ] as const;
 
 /** Shown in the footer and the legal pages. null: the pages show a marked placeholder. */
-export const CONTACT_EMAIL: string | null = null;
+export const CONTACT_EMAIL: string | null = 'quranio.app@gmail.com';
 
 /** Legal notice (Austria: ECG § 5, MedienG §§ 24, 25). null: a marked placeholder. */
 export const PUBLISHER: { name: string | null; address: string | null } = {
