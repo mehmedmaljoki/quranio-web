@@ -13,7 +13,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => !page.includes('/404'),
-      i18n: { defaultLocale: 'en', locales: { en: 'en', de: 'de' } },
+      i18n: { defaultLocale: 'en', locales: { en: 'en', de: 'de', bs: 'bs' } },
     }),
   ],
 });

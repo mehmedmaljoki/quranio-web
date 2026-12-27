@@ -14,10 +14,15 @@
       const head = document.querySelector('header').offsetHeight;
       return head + (innerHeight - head) * 0.3;
     };
-    const share = (el, y) => {
-      const box = el.getBoundingClientRect();
-      return box.height ? (y - box.top) / box.height : 0;
+    // From where a part begins to where the next one does, so that the gap between them counts too.
+    const reach = (block, inside, p) => {
+      const box = block.getBoundingClientRect();
+      if (p < 0) return [box.top, box.height];
+      const top = inside[p].getBoundingClientRect().top;
+      const end = inside[p + 1]?.getBoundingClientRect().top ?? box.bottom;
+      return [top, Math.max(end - top, 1)];
     };
+    const share = ([top, length], y) => ((y - top) / length).toFixed(4);
 
     const place = () => {
       if (scrollY < 40) return '';
@@ -27,8 +32,7 @@
       if (b < 0) return '';
       const inside = parts(all[b]);
       const p = inside.findLastIndex((el) => el.getBoundingClientRect().top <= y);
-      // A part passed long ago says little: then the share of the part is above 1, and it still fits.
-      const at = [b, share(all[b], y).toFixed(4), inside.length, p, p < 0 ? 0 : share(inside[p], y).toFixed(4)];
+      const at = [b, share(reach(all[b], inside, -1), y), inside.length, p, share(reach(all[b], inside, p), y)];
       const open = answers().flatMap((d, i) => (d.open ? [i] : []));
       return `at=${[...at, ...open].join(',')}`;
     };
@@ -44,8 +48,8 @@
       if (!block) return;
       const inside = parts(block);
       const same = p >= 0 && inside.length === count;
-      const box = (same ? inside[p] : block).getBoundingClientRect();
-      scrollTo({ top: scrollY + box.top + box.height * (same ? part : whole) - line(), behavior: 'instant' });
+      const [top, length] = reach(block, inside, same ? p : -1);
+      scrollTo({ top: scrollY + top + length * (same ? part : whole) - line(), behavior: 'instant' });
     };
     go();
     // Once more when the web fonts are there, unless the reader has moved on.

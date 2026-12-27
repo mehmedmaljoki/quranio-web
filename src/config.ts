@@ -30,10 +30,11 @@ export const CONTACT_EMAIL: string | null = 'quranio.app@gmail.com';
  * null: a marked placeholder. */
 export const PUBLISHER: {
   name: string | null;
-  town: { de: string; en: string } | null;
+  /** Per language; English where a language is missing. */
+  town: ({ en: string } & Record<string, string>) | null;
 } = {
   name: 'Mehmed Maljoki',
-  town: { de: 'Wien', en: 'Vienna' },
+  town: { de: 'Wien', en: 'Vienna', bs: 'Beč' },
 };
 
 /** Where the donate button leads, with the service's name for the privacy page.

@@ -23,7 +23,9 @@ for (const file of fs.readdirSync(at('src/copy'))) {
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
   await page.setContent(`<!doctype html><html lang="${code}" dir="${code === 'ar' ? 'rtl' : 'ltr'}"><style>
     @font-face{font-family:F;font-weight:100 900;src:url(${font('@fontsource-variable/fraunces', 'fraunces-latin-wght-normal.woff2')})}
+    @font-face{font-family:F;font-weight:100 900;unicode-range:U+100-2BA,U+1E00-1EFF;src:url(${font('@fontsource-variable/fraunces', 'fraunces-latin-ext-wght-normal.woff2')})}
     @font-face{font-family:I;font-weight:100 900;src:url(${font('@fontsource-variable/inter', 'inter-latin-wght-normal.woff2')})}
+    @font-face{font-family:I;font-weight:100 900;unicode-range:U+100-2BA,U+1E00-1EFF;src:url(${font('@fontsource-variable/inter', 'inter-latin-ext-wght-normal.woff2')})}
     body{margin:0;width:1200px;height:630px;background:#0f1d33;color:#f7f1e5;position:relative;overflow:hidden}
     main{position:absolute;inset:0 0 110px 80px;width:660px;display:flex;flex-direction:column;justify-content:center;gap:26px}
     h1{font:600 88px/1.04 F;margin:0;letter-spacing:-.012em;text-wrap:balance}p{font:500 29px/1.4 I;color:#a9b3c4;margin:0}

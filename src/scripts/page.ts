@@ -7,13 +7,28 @@ declare global {
   }
 }
 
-// "This page is also available in …", only for visitors whose browser prefers that language.
-const hint = document.querySelector<HTMLElement>('[data-language-hint]');
+// "This page is also available in …", only for visitors whose browser prefers another language.
+const hints = [...document.querySelectorAll<HTMLElement>('[data-language-hint]')];
+const spoken = navigator.languages
+  .map((l) => l.slice(0, 2))
+  .find((l) => l === document.documentElement.lang || hints.some((h) => h.dataset.languageHint === l));
+const hint = hints.find((h) => h.dataset.languageHint === spoken);
 if (hint) {
-  const here = document.documentElement.lang;
-  const first = navigator.languages.map((l) => l.slice(0, 2)).find((l) => l === here || l === hint.dataset.languageHint);
-  hint.hidden = first !== hint.dataset.languageHint;
+  hint.hidden = false;
   addEventListener('scroll', () => (hint.hidden = true), { once: true, passive: true });
+}
+
+// The language menu closes with a tap beside it and with Escape.
+const menu = document.querySelector<HTMLDetailsElement>('[data-menu]');
+if (menu) {
+  addEventListener('click', (e) => {
+    if (!menu.contains(e.target as Node)) menu.open = false;
+  });
+  addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !menu.open) return;
+    menu.open = false;
+    menu.querySelector('summary')!.focus();
+  });
 }
 
 const statistics = document.querySelector('script[data-goatcounter]') !== null;

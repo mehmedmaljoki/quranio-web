@@ -34,7 +34,7 @@ The app gets these from this site, so their addresses must never change once an 
 
 | File | What for |
 | --- | --- |
-| `/app-privacy/`, `/de/app-datenschutz/` | privacy policy of the app, linked from the app and both stores (`src/legal/app.<language>.md`) |
+| `/app-privacy/`, `/de/app-datenschutz/`, `/bs/app-privatnost/` | privacy policy of the app, linked from the app and both stores (`src/legal/app.<language>.md`) |
 | `/app-version.json` | notice about a new version. After every release set `latest` once both stores show it. `minimum` forces an update, so only for a broken version |
 | `/search-index/*.db` | prepared search per translation. A new index version adds files; the old ones stay |
 

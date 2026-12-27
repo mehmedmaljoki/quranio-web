@@ -13,6 +13,6 @@ Quranio is an app for memorizing, reading and listening to the Quran. This site 
 
 ## Notes on the content
 
-- Verse 54:17 is given in the riwaya of Hafs. English translation: Saheeh International. German translation: Frank Bubenheim and Nadeem Elyas.
+- Verse 54:17 is given in the riwaya of Hafs. English translation: Saheeh International. German translation: Frank Bubenheim and Nadeem Elyas. Bosnian translation: Besim Korkut.
 - Fonts: Fraunces, Inter and Amiri Quran, all under the SIL Open Font License 1.1.
 - App Store and the Apple logo are trademarks of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.

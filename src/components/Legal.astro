@@ -17,7 +17,7 @@ const values: Record<string, string> = {
   donateService: DONATE?.service ?? '',
   signupService: SIGNUP_SERVICE ?? open(de ? 'E-Mail-Dienst' : 'email service'),
   name: PUBLISHER.name ?? open(de ? 'Vor- und Nachname' : 'full name'),
-  town: PUBLISHER.town?.[de ? 'de' : 'en'] ?? open(de ? 'Ort und Land, ohne Straße' : 'town and country, no street'),
+  town: PUBLISHER.town?.[lang.code] ?? PUBLISHER.town?.en ?? open(de ? 'Ort und Land, ohne Straße' : 'town and country, no street'),
   email: CONTACT_EMAIL ? `[${CONTACT_EMAIL}](mailto:${CONTACT_EMAIL})` : open(de ? 'E-Mail-Adresse' : 'email address'),
   appPrivacy: hrefFor(lang, 'app'),
   sitePrivacy: hrefFor(lang, 'privacy'),
