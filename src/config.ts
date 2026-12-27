@@ -30,7 +30,7 @@ export const CONTACT_EMAIL: string | null = 'quranio.app@gmail.com';
  * null: a marked placeholder. */
 export const PUBLISHER: { name: string | null; town: string | null } = {
   name: 'Mehmed Maljoki',
-  town: null,
+  town: 'Vienna',
 };
 
 /** GoatCounter's site code (https://<code>.goatcounter.com). null: no statistics, no script,
