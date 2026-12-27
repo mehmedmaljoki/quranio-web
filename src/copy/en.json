@@ -96,8 +96,28 @@
   },
   "sincerity": {
     "title": "Free. No ads. No selling your data.",
-    "body": "Quranio is meant as sadaqa jariya, a good deed that continues for as long as someone learns with it. Nobody who wants to become a Hafiz should have to pay for it.",
-    "support": "If you wish, you can support Quranio with a one-time purchase in the app. As thanks you receive more widgets, app icons and colours. Everything for your hifz stays free for everyone."
+    "body": "Quranio is meant as sadaqa jariya, a good deed that continues for as long as someone learns with it. Nobody who wants to become a Hafiz should have to pay for it."
+  },
+  "support": {
+    "title": "Give something that continues.",
+    "body": "Supporting Quranio helps people memorize the Quran and keep it, and keeps the app free for everyone. May Allah accept it as sadaqa jariya.",
+    "hadith": "When a person dies, their deeds come to an end except for three: ongoing charity (sadaqa jariya), knowledge that others benefit from, or a righteous child who prays for them.",
+    "hadithSource": "The Prophet ﷺ, narrated by Abu Hurayra · Sahih Muslim 1631",
+    "donate": {
+      "title": "Donate",
+      "body": "Voluntary, in the amount you choose.",
+      "button": "Donate now",
+      "note": "Your donation goes to Mehmed Maljoki, the developer of Quranio. It is meant as voluntary sadaqa, not as zakat, and is not tax-deductible."
+    },
+    "app": {
+      "title": "Support in the app",
+      "body": "With a one-time purchase. As thanks you receive more widgets, app icons and colours. Everything for your hifz stays free for everyone.",
+      "button": "Get the app"
+    },
+    "free": {
+      "title": "Without money",
+      "body": "Show Quranio to someone who is learning the Quran, and remember us in your dua."
+    }
   },
   "roadmap": {
     "title": "From your first letter to Hafiz",
@@ -160,7 +180,8 @@
     "imprint": "Legal notice",
     "privacy": "Privacy",
     "app": "App privacy",
-    "contact": "Contact"
+    "contact": "Contact",
+    "support": "Support"
   },
   "a11y": {
     "skip": "Skip to content",

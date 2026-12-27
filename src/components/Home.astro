@@ -10,6 +10,7 @@ import Problem from './Problem.astro';
 import Roadmap from './Roadmap.astro';
 import Sincerity from './Sincerity.astro';
 import Steps from './Steps.astro';
+import Support from './Support.astro';
 interface Props { t: Copy; lang: Language }
 const { t, lang } = Astro.props;
 // Store reviews have their place between Roadmap and Faq once there are enough of them.
@@ -21,6 +22,7 @@ const { t, lang } = Astro.props;
 <JuzHeart t={t} />
 <Features t={t} lang={lang.code} />
 <Sincerity t={t} />
+<Support t={t} />
 <Roadmap t={t} />
 <Faq t={t} />
 <FinalCta t={t} lang={lang.code} />

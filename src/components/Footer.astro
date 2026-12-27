@@ -4,11 +4,13 @@ import { SHOWN, hrefFor, type Copy, type Language, type PageKind } from '../i18n
 import Wordmark from './Wordmark.astro';
 interface Props { t: Copy; lang: Language; page: PageKind }
 const { t, lang, page } = Astro.props;
+// Not on the app's privacy page: the iPhone app opens it, and Apple allows no way from an app to a donation.
 ---
 <footer class="night"><div class="wrap">
   <div class="about"><Wordmark /><p class="muted">{t.footer.official}</p></div>
   <nav aria-label={t.a11y.official}><ul>{SOCIAL.map((s) => <li><a href={s.url} rel="me">{s.name}</a></li>)}</ul></nav>
   <nav aria-label={t.a11y.legal}><ul>
+    {page !== 'app' && <li><a href={`${hrefFor(lang)}#support`}>{t.footer.support}</a></li>}
     <li><a href={CONTACT_EMAIL ? `mailto:${CONTACT_EMAIL}` : hrefFor(lang, 'imprint')}>{t.footer.contact}</a></li>
     <li><a href={hrefFor(lang, 'imprint')}>{t.footer.imprint}</a></li>
     <li><a href={hrefFor(lang, 'privacy')}>{t.footer.privacy}</a></li>

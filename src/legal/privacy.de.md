@@ -17,6 +17,8 @@ Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc. (88 Colin P. Kel
 
 {{signup}}
 
+{{donate}}
+
 ## Links zu den Stores und zu sozialen Netzwerken
 
 Die Knöpfe zum App Store, zu Google Play, Instagram, TikTok und YouTube sind einfache Links. Erst wenn du sie antippst, bekommen diese Anbieter Daten von dir. Dann gelten ihre Datenschutzregeln.

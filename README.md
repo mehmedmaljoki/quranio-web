@@ -15,7 +15,7 @@ npm run build     # writes dist/
 | --- | --- |
 | Texts | `src/copy/<language>.json`, one file per language |
 | Legal notice, privacy | `src/legal/<page>.<language>.md` |
-| Address of the site, contact, store links, statistics, sign-up | `src/config.ts` |
+| Address of the site, contact, store links, donation link, statistics, sign-up | `src/config.ts` |
 | Colours, type, radii | top of `src/styles/global.css` |
 | Sections, in order | `src/components/Home.astro` |
 | Screenshots | `src/assets/shots/<language>/`, converted to AVIF and WebP by the build |
@@ -39,6 +39,8 @@ The app gets these from this site, so their addresses must never change once an 
 | `/search-index/*.db` | prepared search per translation. A new index version adds files; the old ones stay |
 
 ## Statistics (off)
+
+`DONATE` in `src/config.ts` (address and name of the service) switches on the donate button and its paragraph on the privacy page. Without it the section `#support` shows the purchase in the app and the ways without money.
 
 `GOATCOUNTER_CODE` in `src/config.ts` switches on [GoatCounter](https://www.goatcounter.com) (no cookies) and its paragraph on the privacy page. Clicks are counted as `<store>-<place>-<source>`, for example `google-play-hero-instagram`. The source comes from the link: `?utm_source=instagram`, `tiktok` or `youtube`.
 

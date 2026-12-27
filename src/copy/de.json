@@ -96,8 +96,28 @@
   },
   "sincerity": {
     "title": "Kostenlos. Ohne Werbung. Kein Verkauf deiner Daten.",
-    "body": "Quranio ist als Sadaqa dschāriya gedacht, als Wohltat, die weiterwirkt, solange jemand damit lernt. Wer Hafiz werden möchte, soll dafür nicht zahlen müssen.",
-    "support": "Wenn du magst, kannst du Quranio mit einem einmaligen Kauf in der App unterstützen. Als Dank bekommst du weitere Widgets, App-Symbole und Farben. Alles für deinen Hifz bleibt für alle frei."
+    "body": "Quranio ist als Sadaqa dschāriya gedacht, als Wohltat, die weiterwirkt, solange jemand damit lernt. Wer Hafiz werden möchte, soll dafür nicht zahlen müssen."
+  },
+  "support": {
+    "title": "Gib etwas, das weiterwirkt.",
+    "body": "Wer Quranio mitträgt, hilft Menschen, den Koran zu lernen und zu behalten, und hält die App für alle frei. Möge Allah es als Sadaqa dschāriya annehmen.",
+    "hadith": "Wenn der Mensch stirbt, enden seine Taten, außer dreien: einer fortwährenden Spende (Sadaqa dschāriya), Wissen, aus dem Nutzen gezogen wird, oder einem rechtschaffenen Kind, das für ihn bittet.",
+    "hadithSource": "Der Prophet ﷺ, überliefert von Abu Huraira · Sahih Muslim 1631",
+    "donate": {
+      "title": "Spenden",
+      "body": "Freiwillig und in der Höhe, die du wählst.",
+      "button": "Jetzt spenden",
+      "note": "Deine Spende geht an Mehmed Maljoki, den Entwickler von Quranio. Sie ist als freiwillige Sadaqa gedacht, nicht als Zakat, und nicht steuerlich absetzbar."
+    },
+    "app": {
+      "title": "In der App unterstützen",
+      "body": "Mit einem einmaligen Kauf. Als Dank bekommst du weitere Widgets, App-Symbole und Farben. Alles für deinen Hifz bleibt für alle frei.",
+      "button": "App laden"
+    },
+    "free": {
+      "title": "Ohne Geld",
+      "body": "Zeig Quranio jemandem, der den Koran lernt, und schließ uns in dein Bittgebet ein."
+    }
   },
   "roadmap": {
     "title": "Vom ersten Buchstaben bis zum Hafiz",
@@ -160,7 +180,8 @@
     "imprint": "Impressum",
     "privacy": "Datenschutz",
     "app": "Datenschutz der App",
-    "contact": "Kontakt"
+    "contact": "Kontakt",
+    "support": "Unterstützen"
   },
   "a11y": {
     "skip": "Zum Inhalt",

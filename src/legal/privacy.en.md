@@ -17,6 +17,8 @@ The site is hosted on GitHub Pages, a service of GitHub, Inc. (88 Colin P. Kelly
 
 {{signup}}
 
+{{donate}}
+
 ## Links to the stores and social networks
 
 The buttons to the App Store, Google Play, Instagram, TikTok and YouTube are plain links. These providers receive data from you only when you follow them. Their own privacy rules then apply.

@@ -36,6 +36,10 @@ export const PUBLISHER: {
   town: { de: 'Wien', en: 'Vienna' },
 };
 
+/** Where the donate button leads, with the service's name for the privacy page.
+ * null: no donate button; the other ways to support stay. */
+export const DONATE: { url: string; service: string } | null = null;
+
 /** GoatCounter's site code (https://<code>.goatcounter.com). null: no statistics, no script,
  * no request, and the privacy page does not mention it. */
 export const GOATCOUNTER_CODE: string | null = null;

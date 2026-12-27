@@ -1,6 +1,6 @@
 ---
 import { marked } from 'marked';
-import { CONTACT_EMAIL, GOATCOUNTER_CODE, PUBLISHER, SIGNUP_ACTION, SIGNUP_SERVICE } from '../config';
+import { CONTACT_EMAIL, DONATE, GOATCOUNTER_CODE, PUBLISHER, SIGNUP_ACTION, SIGNUP_SERVICE } from '../config';
 import { copyFor, hrefFor, type Language, type PageKind } from '../i18n';
 interface Props { lang: Language; page: PageKind }
 const { lang, page } = Astro.props;
@@ -13,6 +13,8 @@ const de = lang.code === 'de';
 const values: Record<string, string> = {
   analytics: GOATCOUNTER_CODE ? read('analytics') : '',
   signup: SIGNUP_ACTION ? read('signup') : '',
+  donate: DONATE ? read('donate') : '',
+  donateService: DONATE?.service ?? '',
   signupService: SIGNUP_SERVICE ?? open(de ? 'E-Mail-Dienst' : 'email service'),
   name: PUBLISHER.name ?? open(de ? 'Vor- und Nachname' : 'full name'),
   town: PUBLISHER.town?.[de ? 'de' : 'en'] ?? open(de ? 'Ort und Land, ohne Straße' : 'town and country, no street'),
@@ -22,7 +24,7 @@ const values: Record<string, string> = {
   imprint: hrefFor(lang, 'imprint'),
 };
 let text = read(page);
-for (const key of ['analytics', 'signup', 'signupService', 'name', 'town', 'email', 'appPrivacy', 'sitePrivacy', 'imprint']) text = text.replaceAll(`{{${key}}}`, () => values[key]!);
+for (const key of ['analytics', 'signup', 'donate', 'donateService', 'signupService', 'name', 'town', 'email', 'appPrivacy', 'sitePrivacy', 'imprint']) text = text.replaceAll(`{{${key}}}`, () => values[key]!);
 const html = await marked.parse(text, { breaks: true });
 ---
 <article class="wrap block"><h1>{t.footer[page as 'imprint' | 'privacy' | 'app']}</h1><Fragment set:html={html} /></article>
