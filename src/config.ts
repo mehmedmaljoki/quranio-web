@@ -38,7 +38,10 @@ export const PUBLISHER: {
 
 /** Where the donate button leads, with the service's name for the privacy page.
  * null: no donate button; the other ways to support stay. */
-export const DONATE: { url: string; service: string } | null = null;
+export const DONATE: { url: string; service: string } | null = {
+  url: 'https://ko-fi.com/quranioapp',
+  service: '[Ko-fi](https://more.ko-fi.com/privacy)',
+};
 
 /** GoatCounter's site code (https://<code>.goatcounter.com). null: no statistics, no script,
  * no request, and the privacy page does not mention it. */
