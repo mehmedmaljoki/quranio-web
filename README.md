@@ -34,7 +34,7 @@ The app gets these from this site, so their addresses must never change once an 
 
 | File | What for |
 | --- | --- |
-| `/app-privacy/`, `/de/app-datenschutz/`, `/bs/app-privatnost/` | privacy policy of the app, linked from the app and both stores (`src/legal/app.<language>.md`) |
+| `/app-privacy/`, `/de/app-datenschutz/`, `/bs/app-privatnost/`, `/tr/uygulama-gizliligi/`, `/ar/app-privacy/` | privacy policy of the app, linked from the app and both stores (`src/legal/app.<language>.md`) |
 | `/app-version.json` | notice about a new version. After every release set `latest` once both stores show it. `minimum` forces an update, so only for a broken version |
 | `/search-index/*.db` | prepared search per translation. A new index version adds files; the old ones stay |
 
@@ -55,7 +55,7 @@ The app gets these from this site, so their addresses must never change once an 
 3. `src/assets/shots/<code>/`; without them the English pictures show.
 4. `published: true` in `src/i18n.ts`, and the language in `astro.config.mjs` for the sitemap.
 
-`PREVIEW_ALL=1 npm run build` also builds unpublished languages. Arabic runs from right to left; it still needs a heading font with Arabic letters.
+`PREVIEW_ALL=1 npm run build` also builds unpublished languages. Arabic runs from right to left and has its own font, Noto Naskh Arabic.
 
 ## Links that open the app
 

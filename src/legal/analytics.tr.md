@@ -1,0 +1,3 @@
+## İstatistik
+
+Ziyaretleri GoatCounter ile, çerez kullanmadan ve seni yeniden tanımadan sayarız. Açılan sayfa, geldiğin sayfa ya da kampanya, tarayıcı, ekran boyutu ve ülkeye dair kaba bilgiler ve bir mağaza düğmesine dokunulup dokunulmadığı sayılır. Veriler Finlandiya ve Almanya'daki sunucularda durur. Hukuki dayanak, sitenin kullanılıp kullanılmadığını bilmekteki meşru menfaatimizdir (GDPR m. 6/1-f). Paylaşımlarımızdan biriyle geldiysen Google Play düğmesi kaynağı, örneğin “instagram”, Google Play'e iletir. Ayrıntılar [GoatCounter'ın gizlilik açıklamasında](https://www.goatcounter.com/help/privacy).

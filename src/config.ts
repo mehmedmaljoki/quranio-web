@@ -34,7 +34,7 @@ export const PUBLISHER: {
   town: ({ en: string } & Record<string, string>) | null;
 } = {
   name: 'Mehmed Maljoki',
-  town: { de: 'Wien', en: 'Vienna', bs: 'Beč' },
+  town: { de: 'Wien', en: 'Vienna', bs: 'Beč', tr: 'Viyana', ar: 'فيينا' },
 };
 
 /** Where the donate button leads, with the service's name for the privacy page.

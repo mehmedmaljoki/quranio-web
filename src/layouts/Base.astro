@@ -1,5 +1,6 @@
 ---
 import frauncesUrl from '@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url';
+import naskhUrl from '@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2?url';
 import interUrl from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -44,8 +45,7 @@ const data = {
     <link rel="icon" href={asset('icon.svg')} type="image/svg+xml" />
     <link rel="icon" href={asset('icon-48.png')} sizes="48x48" type="image/png" />
     <link rel="apple-touch-icon" href={asset('apple-touch-icon.png')} />
-    <link rel="preload" href={frauncesUrl} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
+    {(lang.code === 'ar' ? [naskhUrl] : [frauncesUrl, interUrl]).map((url) => <link rel="preload" href={url} as="font" type="font/woff2" crossorigin />)}
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={APP.name} />
     <meta property="og:title" content={title} />

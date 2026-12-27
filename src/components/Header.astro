@@ -29,7 +29,7 @@ const many = SHOWN.length > 2;
     <a class="get" href={page === 'home' ? '#download' : `${hrefFor(lang)}#download`}>{t.header.download}</a>
   </div>
   {others.map(({ lang: l, hint }) => (
-    <p class="hint" hidden data-language-hint={l.code} lang={l.code}><a href={hrefFor(l, page)} hreflang={l.code} data-keep-source>{hint}</a></p>
+    <p class="hint" hidden data-language-hint={l.code} lang={l.code} dir={l.dir}><a href={hrefFor(l, page)} hreflang={l.code} data-keep-source>{hint}</a></p>
   ))}
 </header>
 <style>
@@ -55,13 +55,15 @@ const many = SHOWN.length > 2;
   .get:hover { background: #ecc67a; }
   .hint { position: fixed; inset-block-end: max(1rem, env(safe-area-inset-bottom)); inset-inline: 1rem; width: fit-content; margin-inline: auto; background: var(--navy-surface); border-radius: var(--r-s); box-shadow: var(--shadow); }
   .hint a { display: block; padding: 0.7rem 1.1rem; font-size: 0.9375rem; }
+  @media (max-width: 62rem) {
+    nav.many { display: none; }
+    .more { display: block; }
+  }
   @media (max-width: 40rem) {
     .long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
     .short { display: block; }
     .row { gap: 0.5rem; }
     nav ul { gap: 0; }
-    nav.many { display: none; }
-    .more { display: block; }
     /* One tap to the other language; which one is open is plain to see. */
     nav a[aria-current] { display: none; }
     .get { padding-inline: min(1rem, 20px); }
