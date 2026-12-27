@@ -3,6 +3,7 @@ import frauncesUrl from '@fontsource-variable/fraunces/files/fraunces-latin-wght
 import interUrl from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
+import KeepPlace from '../components/KeepPlace.astro';
 import { APP, GOATCOUNTER_CODE, SOCIAL } from '../config';
 import { LANGUAGES, SHOWN, absolute, asset, copyFor, hrefFor, type Copy, type Language, type PageKind } from '../i18n';
 import '../styles/global.css';
@@ -66,6 +67,7 @@ const data = {
     <Header t={t} lang={lang} page={page} other={other} otherHint={other ? copyFor(other.code).langHint : ''} />
     <main id="main"><slot /></main>
     <Footer t={t} lang={lang} page={page} />
+    <KeepPlace />
     <script>
       import '../scripts/page';
     </script>

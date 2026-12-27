@@ -1,0 +1,56 @@
+---
+// Changing the language keeps the place on the page. Both languages are built from the same
+// parts, so the part at the reading line is found again there. The place travels in the address
+// (#at=…) and is taken out of it on arrival: nothing is stored, nothing reaches a server.
+// Inline at the end of the page, so that it runs before the first picture is drawn.
+---
+<script is:inline>
+  (() => {
+    const blocks = () => [...document.querySelectorAll('main > *, body > footer')];
+    // The heart's section stands still while it passes: there only the way through it counts.
+    const parts = (block) => (block.querySelector('[data-heart]') ? [] : [...block.querySelectorAll('h1, h2, h3, p, li, img, blockquote')]);
+    const answers = () => [...document.querySelectorAll('main details')];
+    const line = () => {
+      const head = document.querySelector('header').offsetHeight;
+      return head + (innerHeight - head) * 0.3;
+    };
+    const share = (el, y) => {
+      const box = el.getBoundingClientRect();
+      return box.height ? (y - box.top) / box.height : 0;
+    };
+
+    const place = () => {
+      if (scrollY < 40) return '';
+      const y = line();
+      const all = blocks();
+      const b = all.findLastIndex((el) => el.getBoundingClientRect().top <= y);
+      if (b < 0) return '';
+      const inside = parts(all[b]);
+      const p = inside.findLastIndex((el) => el.getBoundingClientRect().top <= y);
+      // A part passed long ago says little: then the share of the part is above 1, and it still fits.
+      const at = [b, share(all[b], y).toFixed(4), inside.length, p, p < 0 ? 0 : share(inside[p], y).toFixed(4)];
+      const open = answers().flatMap((d, i) => (d.open ? [i] : []));
+      return `at=${[...at, ...open].join(',')}`;
+    };
+    for (const a of document.querySelectorAll('a[data-keep-source]')) a.addEventListener('click', () => (a.hash = place()));
+
+    const found = location.hash.match(/^#at=([\d.,-]+)$/);
+    if (!found) return;
+    history.replaceState(null, '', location.pathname + location.search);
+    const [b, whole, count, p, part, ...open] = found[1].split(',').map(Number);
+    answers().forEach((d, i) => (d.open = open.includes(i)));
+    const go = () => {
+      const block = blocks()[b];
+      if (!block) return;
+      const inside = parts(block);
+      const same = p >= 0 && inside.length === count;
+      const box = (same ? inside[p] : block).getBoundingClientRect();
+      scrollTo({ top: scrollY + box.top + box.height * (same ? part : whole) - line(), behavior: 'instant' });
+    };
+    go();
+    // Once more when the web fonts are there, unless the reader has moved on.
+    const stop = new AbortController();
+    for (const e of ['wheel', 'touchstart', 'keydown', 'pointerdown']) addEventListener(e, () => stop.abort(), { once: true, passive: true });
+    document.fonts.ready.then(() => stop.signal.aborted || go());
+  })();
+</script>
