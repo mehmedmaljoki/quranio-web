@@ -1,0 +1,3 @@
+## Statistika
+
+Posjete brojimo pomoću servisa GoatCounter, bez kolačića i bez ponovnog prepoznavanja posjetilaca. Broje se otvorena stranica, stranica ili kampanja s koje dolaziš, okvirni podaci o pregledniku, veličini ekrana i državi, te da li je dodirnuto dugme trgovine aplikacijama. Podaci se nalaze na serverima u Finskoj i Njemačkoj. Pravna osnova je naš opravdani interes da znamo koristi li se stranica (čl. 6 st. 1 tač. f GDPR-a). Ako dolaziš preko neke naše objave, dodirom na dugme Google Play prosljeđujemo izvor, na primjer „instagram“, Google Playu. Više o tome u [izjavi o privatnosti servisa GoatCounter](https://www.goatcounter.com/help/privacy).

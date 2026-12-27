@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Quranio – Uči Kur'an napamet (hifz) s tedžvidom",
+    "description": "Uči Kur'an napamet i sačuvaj naučeno: pametno ponavljanje, tedžvid uz svaku riječ i cijeli mushaf. Besplatno, bez reklama, bez računa."
+  },
+  "header": {
+    "download": "Preuzmi",
+    "language": "Jezik"
+  },
+  "hero": {
+    "title": "Tvoj hifz, za cijeli život.",
+    "lead": "Uči Kur'an napamet, uz pametno ponavljanje, tedžvid uz svaku riječ i potpuno bez reklama.",
+    "note": "Besplatno · Bez reklama · Bez računa"
+  },
+  "problem": {
+    "title": "Naučiti napamet je teško. Sačuvati je teže.",
+    "body": "Sura koju si prošlog mjeseca dobro znao danas ima praznine. To se dešava skoro svima, jer sa svakim novim džuzom raste i ono što treba ponavljati. Quranio za tebe pazi šta je kada na redu.",
+    "verseTranslation": "A Mi smo Kur'an učinili dostupnim za pouku – pa ima li ikoga ko bi pouku primio?",
+    "verseSource": "El-Kamer 54:17 · Prijevod: Besim Korkut"
+  },
+  "steps": {
+    "title": "Tri koraka, svaki dan",
+    "items": [
+      {
+        "title": "Odaberi šta učiš.",
+        "body": "Počni od bilo kojeg džuza i označi sure koje već znaš."
+      },
+      {
+        "title": "Ponovi ono što je na redu.",
+        "body": "Aplikacija ti svaki dan pokazuje kojim odlomcima si sada najpotrebniji i koliko će to trajati."
+      },
+      {
+        "title": "Gledaj kako se tvoje srce puni.",
+        "body": "Svaki džuz koji naučiš ispuni svoj dio srca zlatom."
+      }
+    ]
+  },
+  "pillars": {
+    "title": "Kao dobar efendija koji te prati",
+    "items": [
+      {
+        "title": "Ostaje u tvom srcu",
+        "body": "Novo se vraća svaki dan, starije u sve većim razmacima, prije nego što izblijedi."
+      },
+      {
+        "title": "S izvorom",
+        "body": "Dodirni riječ i vidi njena pravila tedžvida, često uz odgovarajući stih iz el-Džezerije."
+      },
+      {
+        "title": "Iskreno",
+        "body": "Besplatno i bez reklama, zamišljeno kao trajna sadaka."
+      }
+    ],
+    "note": "Quranio ti pomaže u učenju. Učitelja ne zamjenjuje."
+  },
+  "heart": {
+    "title": "Svaki džuz koji čuvaš postaje dio tvog srca.",
+    "body": "Trideset džuzeva, trideset dijelova. Tvoje srce se puni tvojim tempom."
+  },
+  "features": {
+    "title": "Sve za tvoj hifz na jednom mjestu",
+    "items": [
+      {
+        "title": "Pametno ponavljanje",
+        "body": "Plan za svaki dan, prema vremenu koje imaš."
+      },
+      {
+        "title": "Učenje",
+        "body": "Slušaj, prati tekst, pa uči napamet, ajet po ajet."
+      },
+      {
+        "title": "Tedžvid",
+        "body": "Boje u tekstu i objašnjenje za svako pravilo."
+      },
+      {
+        "title": "Mushaf",
+        "body": "Medinska izdanja, mushaf s tedžvidom u boji, IndoPak ili tekst koji teče."
+      },
+      {
+        "title": "Napredak",
+        "body": "Vidi šta čvrsto stoji, čemu treba pažnja i kojim danima si učio."
+      },
+      {
+        "title": "Podsjetnici",
+        "body": "U vrijeme koje odabereš ili poslije namaza."
+      },
+      {
+        "title": "Svijetlo i tamno",
+        "body": "Mirne boje za dan i za noć."
+      },
+      {
+        "title": "Praćenje mikrofonom (alfa)",
+        "body": "Uči naglas, a skrivena stranica se otkriva riječ po riječ. Prepoznavanje radi na tvom uređaju."
+      }
+    ]
+  },
+  "sincerity": {
+    "title": "Besplatno. Bez reklama. Bez prodaje tvojih podataka.",
+    "body": "Quranio je zamišljen kao trajna sadaka (sadaka džarija), dobro djelo koje traje dok god neko s njim uči. Ko želi postati hafiz, ne bi trebao za to plaćati."
+  },
+  "support": {
+    "title": "Daj nešto što traje.",
+    "body": "Ko podrži Quranio, pomaže ljudima da nauče i sačuvaju Kur'an, a aplikacija ostaje besplatna za sve. Neka Allah to primi kao trajnu sadaku.",
+    "hadith": "Kada čovjek umre, prestaju njegova djela, osim troga: trajne sadake (sadaka džarija), znanja kojim se drugi koriste ili dobrog djeteta koje uči dovu za njega.",
+    "hadithSource": "Poslanik ﷺ, prenosi Ebu Hurejre · Muslim, Sahih 1631",
+    "donate": {
+      "title": "Doniraj",
+      "body": "Dobrovoljno, koliko sam odabereš.",
+      "button": "Doniraj sada",
+      "note": "Tvoja donacija ide Mehmedu Maljokiju, koji razvija Quranio. Zamišljena je kao dobrovoljna sadaka, ne kao zekat, i ne može se odbiti od poreza."
+    },
+    "app": {
+      "title": "Podrži u aplikaciji",
+      "body": "Jednokratnom kupovinom. Kao zahvalu dobijaš još vidžeta, ikona aplikacije i boja. Sve za tvoj hifz ostaje besplatno za sve.",
+      "button": "Preuzmi aplikaciju"
+    },
+    "free": {
+      "title": "Bez novca",
+      "body": "Pokaži Quranio nekome ko uči Kur'an i spomeni nas u svojoj dovi."
+    }
+  },
+  "roadmap": {
+    "title": "Od prvog harfa do hafiza",
+    "body": "Danas te Quranio prati u hifzu. Sljedeće planiramo i put koji vodi do njega.",
+    "items": [
+      {
+        "title": "Kurs harfova (sufara)",
+        "status": "U planu"
+      },
+      {
+        "title": "Učenje čitanja",
+        "status": "U planu"
+      },
+      {
+        "title": "Hifz",
+        "status": "Već u aplikaciji"
+      }
+    ],
+    "signup": {
+      "label": "E-mail adresa",
+      "button": "Obavijesti me",
+      "note": "Jedan e-mail kad novi dio bude gotov. Ništa drugo."
+    }
+  },
+  "faq": {
+    "title": "Pitanja i odgovori",
+    "items": [
+      {
+        "q": "Je li Quranio zaista besplatan?",
+        "a": "Da. Čitanje, slušanje, učenje napamet, ponavljanje i sva statistika su besplatni, bez reklama i bez pretplate. Jednokratna kupovina za podršku je dobrovoljna."
+      },
+      {
+        "q": "Radi li aplikacija bez interneta?",
+        "a": "Da. Tekst Kur'ana, plan učenja, ponavljanje i pravila tedžvida su na tvom uređaju. Za recitacije, štampane stranice mushafa, tefsir i neke prijevode prvi put treba internet, a poslije mogu ostati na uređaju."
+      },
+      {
+        "q": "Jesu li moji podaci privatni?",
+        "a": "Tvoj napredak, bilješke i snimci čuvaju se na tvom uređaju. Nema računa ni praćenja. Automatska sigurnosna kopija može stajati u tvom iCloudu ili tvojoj Google kopiji. Ako podržiš aplikaciju, kupovinu provjerava servis RevenueCat pomoću anonimne oznake."
+      },
+      {
+        "q": "Koji rivajet i koji mushaf?",
+        "a": "Hafs od Asima, kao medinski mushaf s 15 redova, mushaf s tedžvidom u boji, IndoPak mushaf ili tekst koji teče."
+      },
+      {
+        "q": "Koji jezici postoje?",
+        "a": "Aplikacija postoji na bosanskom, engleskom, njemačkom, srpskom, hrvatskom, turskom, albanskom, francuskom, indonezijskom i malajskom. Prijevodi Kur'ana postoje na 21 jeziku."
+      },
+      {
+        "q": "Je li aplikacija za početnike?",
+        "a": "Da. Možeš početi s kratkom surom, slušati je i pratiti uz transkripciju. Kurs arapskih harfova još ne postoji, ali je u planu."
+      }
+    ]
+  },
+  "final": {
+    "title": "Tvoj hifz, za cijeli život.",
+    "body": "Počni danas s jednim ajetom."
+  },
+  "footer": {
+    "official": "Quranio je aplikacija koju razvija Mehmed Maljoki. Na App Storeu se zove „Quranio: Hifz & Memorize Quran“, a na Google Playu „Quranio: Kur'an hifz i Mushaf“. Zvanični nalozi: @quranioapp",
+    "imprint": "Impressum",
+    "privacy": "Privatnost",
+    "app": "Privatnost u aplikaciji",
+    "contact": "Kontakt",
+    "support": "Podrži nas"
+  },
+  "a11y": {
+    "skip": "Na sadržaj",
+    "home": "Quranio, na početnu stranicu",
+    "languages": "Jezici",
+    "stores": "Preuzmi aplikaciju",
+    "official": "Zvanični nalozi",
+    "legal": "Pravne informacije",
+    "heart": "Srce od trideset polja, po jedno za svaki džuz, ispunjeno zlatom."
+  },
+  "langHint": "Ova stranica postoji i na bosanskom.",
+  "badges": {
+    "appStore": "Preuzmi Quranio na App Storeu",
+    "googlePlay": "Preuzmi Quranio na Google Playu"
+  },
+  "shots": {
+    "today": "Stranica „Danas“ u aplikaciji Quranio, na engleskom: 7 odlomaka, 14 minuta, prvo El-Fatiha od 1 do 7, i dugme za početak dana.",
+    "knowledge": "Stranica „Moje znanje“, na engleskom: džuz 30 je označen, El-Bekare još nije.",
+    "day": "Lista za danas, na engleskom: jedan novi odlomak za učenje i šest za ponavljanje, svaki sa svojim trajanjem.",
+    "progress": "Stranica „Napredak“, na engleskom: srce od trideset polja, šest džuzeva u zlatu.",
+    "tajweed": "Riječ s tri označena pravila tedžvida i objašnjenje prvog ispod nje, na engleskom.",
+    "mushaf": "Stranica mushafa s početkom sure En-Nebe'."
+  },
+  "notFound": {
+    "title": "Ova stranica ne postoji.",
+    "body": "Možda se adresa promijenila.",
+    "link": "Na početnu stranicu"
+  }
+}

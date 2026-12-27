@@ -13,7 +13,7 @@ const { t, lang, page, title = t.meta.title, description = t.meta.description, i
 const url = absolute(hrefFor(lang, page));
 const image = absolute(asset(`og/${lang.published ? lang.code : 'en'}.png`));
 const published = LANGUAGES.filter((l) => l.published);
-const other = SHOWN.find((l) => l.code !== lang.code && l.published);
+const others = SHOWN.filter((l) => l.code !== lang.code && l.published).map((l) => ({ lang: l, hint: copyFor(l.code).langHint }));
 const data = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
@@ -64,7 +64,7 @@ const data = {
   </head>
   <body>
     <a class="skip" href="#main">{t.a11y.skip}</a>
-    <Header t={t} lang={lang} page={page} other={other} otherHint={other ? copyFor(other.code).langHint : ''} />
+    <Header t={t} lang={lang} page={page} others={others} />
     <main id="main"><slot /></main>
     <Footer t={t} lang={lang} page={page} />
     <KeepPlace />

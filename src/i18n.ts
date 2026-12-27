@@ -21,7 +21,7 @@ export interface Language {
 export const LANGUAGES: Language[] = [
   { code: 'en', label: 'English', dir: 'ltr', published: true, imprint: 'imprint', privacy: 'privacy', app: 'app-privacy' },
   { code: 'de', label: 'Deutsch', dir: 'ltr', published: true, imprint: 'impressum', privacy: 'datenschutz', app: 'app-datenschutz' },
-  { code: 'bs', label: 'Bosanski', dir: 'ltr', published: false, imprint: 'impressum', privacy: 'privatnost', app: 'app-privatnost' },
+  { code: 'bs', label: 'Bosanski', dir: 'ltr', published: true, imprint: 'impressum', privacy: 'privatnost', app: 'app-privatnost' },
   { code: 'ms', label: 'Bahasa Melayu', dir: 'ltr', published: false, imprint: 'imprint', privacy: 'privasi', app: 'app-privasi' },
   { code: 'ar', label: 'العربية', dir: 'rtl', published: false, imprint: 'imprint', privacy: 'privacy', app: 'app-privacy' },
 ];
