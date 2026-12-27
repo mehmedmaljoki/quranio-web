@@ -198,11 +198,11 @@
     "googlePlay": "Quranio'yu Google Play'den indir"
   },
   "shots": {
-    "today": "Quranio'da “Bugün” sayfası, İngilizce: 7 bölüm, 14 dakika, önce Fatiha 1-7 ve güne başlama düğmesi.",
+    "today": "Quranio'da “Bugün” sayfası: bugün için üç bölüm kaldı, önce Nebe 31–40 ve Naziat 1–15, ve “Ezbere oku” düğmesi.",
     "knowledge": "“Bildiklerim” sayfası, İngilizce: 30. cüz işaretli, Bakara henüz açık.",
     "day": "Günün listesi, İngilizce: öğrenilecek yeni bir bölüm ve tekrar edilecek altı bölüm, her biri süresiyle.",
     "progress": "“İlerleme” sayfası, İngilizce: otuz parçalı bir kalp, altı cüzü altın renginde.",
-    "tajweed": "Numaralı üç tecvid kuralı olan bir kelime ve altında ilkinin açıklaması, İngilizce.",
+    "tajweed": "Numaralı üç tecvid kuralı olan bir kelime ve altında ilkinin açıklaması.",
     "mushaf": "Nebe suresinin başını gösteren bir Mushaf sayfası."
   },
   "notFound": {

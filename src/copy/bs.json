@@ -198,11 +198,11 @@
     "googlePlay": "Preuzmi Quranio na Google Playu"
   },
   "shots": {
-    "today": "Stranica „Danas“ u aplikaciji Quranio, na engleskom: 7 odlomaka, 14 minuta, prvo El-Fatiha od 1 do 7, i dugme za početak dana.",
+    "today": "Stranica „Danas“ u aplikaciji Quranio: još tri mjesta za danas, prvo En-Nebe' 31–40 i En-Nazi'at 1–15, i dugme „Prouči“.",
     "knowledge": "Stranica „Moje znanje“, na engleskom: džuz 30 je označen, El-Bekare još nije.",
     "day": "Lista za danas, na engleskom: jedan novi odlomak za učenje i šest za ponavljanje, svaki sa svojim trajanjem.",
-    "progress": "Stranica „Napredak“, na engleskom: srce od trideset polja, šest džuzeva u zlatu.",
-    "tajweed": "Riječ s tri označena pravila tedžvida i objašnjenje prvog ispod nje, na engleskom.",
+    "progress": "Stranica „Napredak“: srce od trideset polja, četrnaest džuzeva u zlatu.",
+    "tajweed": "Riječ s tri označena pravila tedžvida i objašnjenje prvog ispod nje.",
     "mushaf": "Stranica mushafa s početkom sure En-Nebe'."
   },
   "notFound": {
