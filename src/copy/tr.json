@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "title": "Quranio – Tecvidle Kur'an ezberle (hıfz)",
+    "description": "Kur'an'ı ezberle ve ezberini koru: akıllı tekrar, her kelimede tecvid ve tam Mushaf. Ücretsiz, reklamsız, hesapsız."
+  },
+  "header": {
+    "download": "İndir",
+    "language": "Dil"
+  },
+  "hero": {
+    "title": "Hıfzın, ömür boyu seninle.",
+    "lead": "Akıllı tekrar ve her kelimede tecvidle, reklamsız ve sakin bir ortamda Kur'an'ı ezberle.",
+    "note": "Ücretsiz · Reklamsız · Hesapsız"
+  },
+  "problem": {
+    "title": "Ezberlemek zordur. Ezberi korumak daha zor.",
+    "body": "Geçen ay iyi bildiğin bir surede bugün boşluklar var. Bu neredeyse herkesin başına gelir, çünkü her yeni cüzle tekrar edilecekler de artar. Quranio neyin ne zaman tekrar edileceğini senin için takip eder.",
+    "verseTranslation": "Andolsun biz Kur'ân'ı öğüt almak için kolaylaştırdık. Öğüt alan yok mudur?",
+    "verseSource": "Kamer 54:17 · Meal: Elmalılı Hamdi Yazır"
+  },
+  "steps": {
+    "title": "Her gün üç adım",
+    "items": [
+      {
+        "title": "Ne ezberleyeceğini seç.",
+        "body": "İstediğin cüzden başla ve zaten bildiğin sureleri işaretle."
+      },
+      {
+        "title": "Zamanı geleni tekrar et.",
+        "body": "Uygulama her gün hangi bölümlerin sana en çok ihtiyaç duyduğunu ve ne kadar süreceğini gösterir."
+      },
+      {
+        "title": "Kalbinin doluşunu izle.",
+        "body": "Ezberlediğin her cüz, kalpteki yerini altınla doldurur."
+      }
+    ]
+  },
+  "pillars": {
+    "title": "Yanında iyi bir hoca gibi",
+    "items": [
+      {
+        "title": "Kalbinde kalır",
+        "body": "Yeni ezber her gün, eskisi giderek uzayan aralıklarla, silinmeden önce geri gelir."
+      },
+      {
+        "title": "Kaynağıyla",
+        "body": "Bir kelimeye dokun, tecvid kurallarını gör; çoğu zaman Cezerî'nin ilgili beytiyle birlikte."
+      },
+      {
+        "title": "Samimi",
+        "body": "Ücretsiz ve reklamsız, sadaka-i cariye niyetiyle hazırlandı."
+      }
+    ],
+    "note": "Quranio çalışmana yardım eder. Hocanın yerini tutmaz."
+  },
+  "heart": {
+    "title": "Koruduğun her cüz kalbinin bir parçası olur.",
+    "body": "Otuz cüz, otuz parça. Kalbin kendi hızında dolar."
+  },
+  "features": {
+    "title": "Hıfzın için her şey tek yerde",
+    "items": [
+      {
+        "title": "Akıllı tekrar",
+        "body": "Her gün için, vaktine uyan bir plan."
+      },
+      {
+        "title": "Ezberleme",
+        "body": "Dinle, takip ederek oku, sonra ezberden oku; ayet ayet."
+      },
+      {
+        "title": "Tecvid",
+        "body": "Metinde renkler ve her kural için bir açıklama."
+      },
+      {
+        "title": "Mushaf",
+        "body": "Medine baskıları, tecvidli Mushaf, IndoPak ya da akan metin."
+      },
+      {
+        "title": "İlerleme",
+        "body": "Neyin sağlam olduğunu, neyin özen istediğini ve hangi günler çalıştığını gör."
+      },
+      {
+        "title": "Hatırlatıcılar",
+        "body": "Seçtiğin saatte ya da bir namazdan sonra."
+      },
+      {
+        "title": "Açık ve koyu",
+        "body": "Gündüz ve gece için sakin renkler."
+      },
+      {
+        "title": "Mikrofonla takip (Alfa)",
+        "body": "Oku, gizli sayfa kelime kelime açılsın. Tanıma cihazında çalışır."
+      }
+    ]
+  },
+  "sincerity": {
+    "title": "Ücretsiz. Reklamsız. Verilerin satılmaz.",
+    "body": "Quranio, sadaka-i cariye niyetiyle hazırlandı: biri onunla öğrendikçe devam eden bir iyilik. Hafız olmak isteyen kimse bunun için para ödemek zorunda kalmamalı."
+  },
+  "support": {
+    "title": "Devam eden bir hayra ortak ol.",
+    "body": "Quranio'ya destek olan, insanların Kur'an'ı ezberleyip korumasına yardım eder ve uygulamanın herkese ücretsiz kalmasını sağlar. Allah bunu sadaka-i cariye olarak kabul etsin.",
+    "hadith": "İnsan öldüğünde ameli kesilir; ancak üç şey müstesna: sadaka-i cariye, faydalanılan ilim ve kendisine dua eden salih evlat.",
+    "hadithSource": "Hz. Peygamber ﷺ, Ebû Hüreyre'den rivayetle · Müslim 1631",
+    "donate": {
+      "title": "Bağış yap",
+      "body": "Gönüllü olarak, istediğin miktarda.",
+      "button": "Şimdi bağış yap",
+      "note": "Bağışın, Quranio'nun geliştiricisi Mehmed Maljoki'ye gider. Zekât değil, gönüllü sadaka olarak düşünülmüştür ve vergiden düşülemez."
+    },
+    "app": {
+      "title": "Uygulamada destekle",
+      "body": "Tek seferlik bir satın almayla. Teşekkür olarak yeni widget'lar, uygulama simgeleri ve renkler alırsın. Hıfzın için her şey herkese ücretsiz kalır.",
+      "button": "Uygulamayı indir"
+    },
+    "free": {
+      "title": "Parasız",
+      "body": "Quranio'yu Kur'an öğrenen birine göster ve bizi duanda an."
+    }
+  },
+  "roadmap": {
+    "title": "İlk harften hafızlığa",
+    "body": "Quranio bugün hıfzında yanında. Sırada, oraya götüren yol var.",
+    "items": [
+      {
+        "title": "Elif-Ba kursu",
+        "status": "Planlanıyor"
+      },
+      {
+        "title": "Okumayı öğrenme",
+        "status": "Planlanıyor"
+      },
+      {
+        "title": "Hıfz",
+        "status": "Şimdi uygulamada"
+      }
+    ],
+    "signup": {
+      "label": "E-posta adresi",
+      "button": "Bana haber ver",
+      "note": "Yeni bir bölüm hazır olunca tek bir e-posta. Başka bir şey yok."
+    }
+  },
+  "faq": {
+    "title": "Sorular ve cevaplar",
+    "items": [
+      {
+        "q": "Quranio gerçekten ücretsiz mi?",
+        "a": "Evet. Okuma, dinleme, ezberleme, tekrar ve tüm istatistikler ücretsizdir; reklam ve abonelik yoktur. Uygulamayı desteklemek için tek seferlik satın alma isteğe bağlıdır."
+      },
+      {
+        "q": "İnternetsiz çalışır mı?",
+        "a": "Evet. Kur'an metni, planın, tekrar ve tecvid kuralları cihazındadır. Kıraatler, basılı Mushaf sayfaları, tefsir ve bazı mealler ilk seferde internet ister, sonra cihazında kalabilir."
+      },
+      {
+        "q": "Verilerim gizli mi?",
+        "a": "İlerlemen, notların ve kayıtların cihazında durur. Hesap ve takip yoktur. Otomatik yedek kendi iCloud'unda ya da Google yedeğinde durabilir. Uygulamayı desteklersen satın almayı RevenueCat hizmeti anonim bir kimlikle doğrular."
+      },
+      {
+        "q": "Hangi rivayet ve hangi Mushaf?",
+        "a": "Âsım'dan Hafs rivayeti; 15 satırlı Medine Mushafı, tecvidli Mushaf, IndoPak Mushafı ya da akan metin olarak."
+      },
+      {
+        "q": "Hangi diller var?",
+        "a": "Uygulama Türkçe, İngilizce, Almanca, Boşnakça, Sırpça, Hırvatça, Arnavutça, Fransızca, Endonezce ve Malayca olarak sunulur. Kur'an mealleri 21 dildedir."
+      },
+      {
+        "q": "Yeni başlayanlara uygun mu?",
+        "a": "Evet. Kısa bir sureyle başlayabilir, onu dinleyebilir ve Latin harfli okunuşuyla takip edebilirsin. Arap harfleri için bir kurs da planlanıyor."
+      }
+    ]
+  },
+  "final": {
+    "title": "Hıfzın, ömür boyu seninle.",
+    "body": "Bugün bir ayetle başla."
+  },
+  "footer": {
+    "official": "Quranio, Mehmed Maljoki'nin uygulamasıdır. App Store'da ve Google Play'de adı “Quranio: Kur'an Ezber & Mushaf”. Resmî hesaplar: @quranioapp",
+    "imprint": "Künye",
+    "privacy": "Gizlilik",
+    "app": "Uygulamanın gizliliği",
+    "contact": "İletişim",
+    "support": "Destek ol"
+  },
+  "a11y": {
+    "skip": "İçeriğe geç",
+    "home": "Quranio, ana sayfa",
+    "languages": "Diller",
+    "stores": "Uygulamayı indir",
+    "official": "Resmî hesaplar",
+    "legal": "Yasal bilgiler",
+    "heart": "Her cüz için bir tane olmak üzere otuz parçadan oluşan, altınla dolu bir kalp."
+  },
+  "langHint": "Bu sayfa Türkçe olarak da var.",
+  "badges": {
+    "appStore": "Quranio'yu App Store'dan indir",
+    "googlePlay": "Quranio'yu Google Play'den indir"
+  },
+  "shots": {
+    "today": "Quranio'da “Bugün” sayfası, İngilizce: 7 bölüm, 14 dakika, önce Fatiha 1-7 ve güne başlama düğmesi.",
+    "knowledge": "“Bildiklerim” sayfası, İngilizce: 30. cüz işaretli, Bakara henüz açık.",
+    "day": "Günün listesi, İngilizce: öğrenilecek yeni bir bölüm ve tekrar edilecek altı bölüm, her biri süresiyle.",
+    "progress": "“İlerleme” sayfası, İngilizce: otuz parçalı bir kalp, altı cüzü altın renginde.",
+    "tajweed": "Numaralı üç tecvid kuralı olan bir kelime ve altında ilkinin açıklaması, İngilizce.",
+    "mushaf": "Nebe suresinin başını gösteren bir Mushaf sayfası."
+  },
+  "notFound": {
+    "title": "Bu sayfa yok.",
+    "body": "Adres değişmiş olabilir.",
+    "link": "Ana sayfaya git"
+  }
+}

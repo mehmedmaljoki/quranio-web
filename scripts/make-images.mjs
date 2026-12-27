@@ -26,8 +26,10 @@ for (const file of fs.readdirSync(at('src/copy'))) {
     @font-face{font-family:F;font-weight:100 900;unicode-range:U+100-2BA,U+1E00-1EFF;src:url(${font('@fontsource-variable/fraunces', 'fraunces-latin-ext-wght-normal.woff2')})}
     @font-face{font-family:I;font-weight:100 900;src:url(${font('@fontsource-variable/inter', 'inter-latin-wght-normal.woff2')})}
     @font-face{font-family:I;font-weight:100 900;unicode-range:U+100-2BA,U+1E00-1EFF;src:url(${font('@fontsource-variable/inter', 'inter-latin-ext-wght-normal.woff2')})}
+    @font-face{font-family:N;font-weight:400 700;src:url(${font('@fontsource-variable/noto-naskh-arabic', 'noto-naskh-arabic-arabic-wght-normal.woff2')})}
+    :lang(ar) h1{font:600 76px/1.4 N,F!important;letter-spacing:0!important}:lang(ar) p{font-family:N,I!important}
     body{margin:0;width:1200px;height:630px;background:#0f1d33;color:#f7f1e5;position:relative;overflow:hidden}
-    main{position:absolute;inset:0 0 110px 80px;width:660px;display:flex;flex-direction:column;justify-content:center;gap:26px}
+    main{position:absolute;inset-block:0 110px;inset-inline-start:80px;width:660px;display:flex;flex-direction:column;justify-content:center;gap:26px}
     h1{font:600 88px/1.04 F;margin:0;letter-spacing:-.012em;text-wrap:balance}p{font:500 29px/1.4 I;color:#a9b3c4;margin:0}
     img{position:absolute;inset-block-start:58px;inset-inline-end:50px;width:430px}
     svg{position:absolute;inset:auto 0 0;width:1200px;height:110px}</style>

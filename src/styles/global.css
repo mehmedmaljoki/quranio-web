@@ -3,6 +3,7 @@
 @font-face { font-family: 'Inter'; font-weight: 100 900; font-display: swap; src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+2000-206F, U+2212; }
 @font-face { font-family: 'Inter'; font-weight: 100 900; font-display: swap; src: url('@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+1E00-1EFF; }
 @font-face { font-family: 'Amiri Quran'; font-display: swap; src: url('@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Noto Naskh Arabic'; font-weight: 400 700; font-display: swap; src: url('@fontsource-variable/noto-naskh-arabic/files/noto-naskh-arabic-arabic-wght-normal.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+200C-200E, U+2010-2011, U+FB50-FDFF, U+FE70-FEFC; }
 /* Same widths as the web fonts, so nothing moves when they arrive. */
 @font-face { font-family: 'Fraunces fallback'; src: local('Georgia'); size-adjust: 101%; ascent-override: 97%; descent-override: 25%; line-gap-override: 0%; }
 @font-face { font-family: 'Inter fallback'; src: local('Arial'); size-adjust: 107%; ascent-override: 90%; descent-override: 22.5%; line-gap-override: 0%; }
@@ -19,7 +20,7 @@
   --gutter: clamp(1.25rem, 5vw, 3rem);
   --space: clamp(4.5rem, 11vw, 8.5rem);
 }
-:lang(ar) { --display: 'Noto Naskh Arabic', 'Geeza Pro', 'Amiri Quran', serif; --text: 'Noto Naskh Arabic', 'Geeza Pro', system-ui, sans-serif; }
+:lang(ar) { --display: 'Noto Naskh Arabic', 'Fraunces', 'Geeza Pro', serif; --text: 'Noto Naskh Arabic', 'Inter', 'Geeza Pro', system-ui, sans-serif; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
@@ -30,12 +31,16 @@ img { height: auto; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 h1, h2 { font-family: var(--display); font-weight: 600; letter-spacing: -0.012em; text-wrap: balance; }
-:lang(ar) :is(h1, h2) { letter-spacing: 0; }
+
 /* The vw limits only matter with very large text on a phone: headings then grow less than the
    text, so that no word has to break. */
 h1 { font-size: min(clamp(2.65rem, 1.55rem + 4.7vw, 5rem), 13.5vw); line-height: 1.05; }
 h2 { font-size: min(clamp(2rem, 1.45rem + 2.4vw, 3.4rem), 10.25vw); line-height: 1.12; }
 h3 { font-size: min(1.1875rem, 7.5vw); line-height: 1.35; font-weight: 650; }
+/* Arabic letters stand higher and deeper than Latin ones and must not be spaced apart. */
+html:lang(ar) body { line-height: 1.85; }
+html:lang(ar) :is(h1, h2) { letter-spacing: 0; line-height: 1.4; }
+html:lang(ar) h3 { font-size: min(1.25rem, 7.5vw); line-height: 1.6; }
 p { text-wrap: pretty; }
 a { color: inherit; text-underline-offset: 0.2em; }
 :focus-visible { outline: 3px solid var(--gold-text); outline-offset: 4px; border-radius: 4px; }
