@@ -37,6 +37,7 @@ The app gets these from this site, so their addresses must never change once an 
 | `/app-privacy/`, `/de/app-datenschutz/`, `/bs/app-privatnost/`, `/tr/uygulama-gizliligi/`, `/ar/app-privacy/` | privacy policy of the app, linked from the app and both stores (`src/legal/app.<language>.md`) |
 | `/app-version.json` | notice about a new version. After every release set `latest` once both stores show it. `minimum` forces an update, so only for a broken version |
 | `/search-index/*.db` | prepared search per translation. A new index version adds files; the old ones stay |
+| `/mutun/<tuhfa\|jazariyya\|shatibiyya>/NNN.mp3` | recitations of the Mutūn by Ayman Suwayd (used with permission), about 200 MB. The app cuts verses out of them by the millisecond: never re-encode or replace a file, a new recording gets a new folder. GitHub Pages allows 1 GB per site and about 100 GB of traffic a month |
 
 ## Statistics (off)
 

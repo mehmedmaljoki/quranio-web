@@ -1,6 +1,6 @@
 Bu açıklama iPhone, iPad ve Android'deki Quranio uygulaması için geçerlidir. Bu web sitesi için [ayrı bir gizlilik açıklaması]({{sitePrivacy}}) vardır.
 
-Tarih: 26 Aralık 2026
+Tarih: 1 Ocak 2027
 
 ## Kısaca
 
@@ -44,7 +44,7 @@ Uygulama yalnızca senin kaydetmek istediğin görselleri kaydeder, örneğin du
 
 ## İnternetten gelen içerik
 
-Uygulama kıraatleri, yazı tiplerini, mealleri ve tefsirleri gerektiğinde başka sağlayıcıların sunucularından indirir: Quran.com ve Quran Foundation, EveryAyah, QuranicAudio, MP3Quran, QuranEnc, Internet Archive, jsDelivr ve GitHub. Arama dosyalarını ve yeni sürüm bildirimini GitHub'da bulunan bu web sitesinden alır. İnternetteki her erişimde olduğu gibi bu sunucular IP adresini görür. Adın ve ilerlemen bu sırada gönderilmez.
+Uygulama kıraatleri, yazı tiplerini, mealleri ve tefsirleri gerektiğinde başka sağlayıcıların sunucularından indirir: Quran.com ve Quran Foundation, EveryAyah, QuranicAudio, MP3Quran, QuranEnc, Internet Archive, jsDelivr ve GitHub. Arama dosyalarını, ders manzumelerinin (Mütûn) okunuşlarını ve yeni sürüm bildirimini GitHub'da bulunan bu web sitesinden alır. İnternetteki her erişimde olduğu gibi bu sunucular IP adresini görür. Adın ve ilerlemen bu sırada gönderilmez.
 
 ## Gönüllü destek (Quranio Pro)
 
