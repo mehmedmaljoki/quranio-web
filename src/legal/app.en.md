@@ -1,6 +1,6 @@
 This policy covers the Quranio app on iPhone, iPad and Android. This website has [its own privacy policy]({{sitePrivacy}}).
 
-Last updated: 26 December 2026
+Last updated: 1 January 2027
 
 ## In short
 
@@ -44,7 +44,7 @@ The app only saves pictures you choose to save, such as your heart as a wallpape
 
 ## Content from the internet
 
-When needed, the app loads recitations, fonts, translations and commentaries from the servers of others: Quran.com and Quran Foundation, EveryAyah, QuranicAudio, MP3Quran, QuranEnc, Internet Archive, jsDelivr and GitHub. It loads files for the search and the notice about new versions from this website, which is hosted by GitHub. As with every request on the internet, these servers see your IP address. Your name and your progress are not sent.
+When needed, the app loads recitations, fonts, translations and commentaries from the servers of others: Quran.com and Quran Foundation, EveryAyah, QuranicAudio, MP3Quran, QuranEnc, Internet Archive, jsDelivr and GitHub. It loads files for the search, the recitations of the teaching poems (Mutūn) and the notice about new versions from this website, which is hosted by GitHub. As with every request on the internet, these servers see your IP address. Your name and your progress are not sent.
 
 ## Voluntary support (Quranio Pro)
 

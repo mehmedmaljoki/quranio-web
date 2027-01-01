@@ -1,6 +1,6 @@
 Diese Erklärung gilt für die App Quranio auf iPhone, iPad und Android. Für diese Webseite gibt es eine [eigene Datenschutzerklärung]({{sitePrivacy}}).
 
-Stand: 26. Dezember 2026
+Stand: 1. Januar 2027
 
 ## Kurz gesagt
 
@@ -44,7 +44,7 @@ Die App speichert nur Bilder, die du selbst sichern möchtest, zum Beispiel dein
 
 ## Inhalte aus dem Internet
 
-Rezitationen, Schriften, Übersetzungen und Kommentare lädt die App bei Bedarf von Servern anderer Anbieter: Quran.com und Quran Foundation, EveryAyah, QuranicAudio, MP3Quran, QuranEnc, Internet Archive, jsDelivr und GitHub. Dateien für die Suche und den Hinweis auf neue Versionen lädt sie von dieser Webseite, die bei GitHub liegt. Wie bei jedem Aufruf im Internet sehen diese Server deine IP-Adresse. Dein Name und dein Fortschritt werden dabei nicht gesendet.
+Rezitationen, Schriften, Übersetzungen und Kommentare lädt die App bei Bedarf von Servern anderer Anbieter: Quran.com und Quran Foundation, EveryAyah, QuranicAudio, MP3Quran, QuranEnc, Internet Archive, jsDelivr und GitHub. Dateien für die Suche, die Rezitationen der Lehrgedichte (Mutūn) und den Hinweis auf neue Versionen lädt sie von dieser Webseite, die bei GitHub liegt. Wie bei jedem Aufruf im Internet sehen diese Server deine IP-Adresse. Dein Name und dein Fortschritt werden dabei nicht gesendet.
 
 ## Freiwillige Unterstützung (Quranio Pro)
 

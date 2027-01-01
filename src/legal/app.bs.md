@@ -1,6 +1,6 @@
 Ova izjava vrijedi za aplikaciju Quranio na iPhoneu, iPadu i Androidu. Za ovu web stranicu postoji [posebna izjava o privatnosti]({{sitePrivacy}}).
 
-Stanje: 26. decembar 2026.
+Stanje: 1. januar 2027.
 
 ## Ukratko
 
@@ -44,7 +44,7 @@ Aplikacija sprema samo slike koje sam želiš sačuvati, na primjer svoje srce k
 
 ## Sadržaj s interneta
 
-Recitacije, fontove, prijevode i tefsire aplikacija po potrebi preuzima sa servera drugih pružalaca: Quran.com i Quran Foundation, EveryAyah, QuranicAudio, MP3Quran, QuranEnc, Internet Archive, jsDelivr i GitHub. Datoteke za pretragu i obavijest o novim verzijama preuzima s ove web stranice, koja se nalazi na GitHubu. Kao i pri svakom pristupu internetu, ti serveri vide tvoju IP adresu. Tvoje ime i tvoj napredak se pri tome ne šalju.
+Recitacije, fontove, prijevode i tefsire aplikacija po potrebi preuzima sa servera drugih pružalaca: Quran.com i Quran Foundation, EveryAyah, QuranicAudio, MP3Quran, QuranEnc, Internet Archive, jsDelivr i GitHub. Datoteke za pretragu, recitacije poučnih pjesama (Mutūn) i obavijest o novim verzijama preuzima s ove web stranice, koja se nalazi na GitHubu. Kao i pri svakom pristupu internetu, ti serveri vide tvoju IP adresu. Tvoje ime i tvoj napredak se pri tome ne šalju.
 
 ## Dobrovoljna podrška (Quranio Pro)
 
